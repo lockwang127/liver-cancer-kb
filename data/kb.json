@@ -2,7 +2,7 @@
   "name": "肝癌知识库",
   "name_en": "Liver Cancer Knowledge Base",
   "version": "1.0.0",
-  "build_at": "2026-05-08T11:08:07.514958",
+  "build_at": "2026-05-08T11:09:16.893188",
   "description": "基于CSCO 2024指南等权威来源构建的肝癌结构化知识库",
   "total_triplets": 70,
   "domains": [
