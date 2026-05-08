@@ -1,0 +1,466 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌分子分型与生物标志物知识图谱",
+  "domain": "molecular_biology_biomarkers",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "HCC分子分型",
+      "relation": "增殖型",
+      "tail": "预后差，与HBV感染相关，TP53突变常见，侵袭性强",
+      "source": "TCGA-HCC数据",
+      "evidence": "增殖型HCC具有更差的预后",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "27080225"
+    },
+    {
+      "head": "HCC分子分型",
+      "relation": "非增殖型",
+      "tail": "预后相对较好，与酒精/HCV相关，TERT启动子突变常见",
+      "source": "TCGA-HCC数据",
+      "evidence": "非增殖型HCC预后优于增殖型",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "27080225"
+    },
+    {
+      "head": "TP53突变",
+      "relation": "HCC发生率",
+      "tail": "约20-30%",
+      "source": "TCGA-HCC数据",
+      "evidence": "TP53是HCC最常见的抑癌基因突变",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95,
+      "pmid": "27080225"
+    },
+    {
+      "head": "TERT启动子突变",
+      "relation": "HCC发生率",
+      "tail": "约40-60%",
+      "source": "多中心基因组学研究",
+      "evidence": "TERT启动子突变是HCC最常见的驱动突变",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95,
+      "pmid": "24186859"
+    },
+    {
+      "head": "Wnt/β-catenin通路激活",
+      "relation": "HCC发生率",
+      "tail": "约20-40%",
+      "source": "TCGA-HCC数据",
+      "evidence": "CTNNB1突变导致Wnt通路激活",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "27080225"
+    },
+    {
+      "head": "CTNNB1突变",
+      "relation": "HCC分子特征",
+      "tail": "与Wnt/β-catenin通路激活相关，常为高分化HCC",
+      "source": "TCGA-HCC数据",
+      "evidence": "CTNNB1突变HCC对免疫治疗敏感性较低",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85,
+      "pmid": "27080225"
+    },
+    {
+      "head": "PI3K/AKT/mTOR通路",
+      "relation": "HCC相关改变",
+      "tail": "约30-50% HCC存在该通路异常激活",
+      "source": "临床前研究",
+      "evidence": "mTOR抑制剂在HCC中有一定活性",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85,
+      "pmid": "28423735"
+    },
+    {
+      "head": "RAS/RAF/MAPK通路",
+      "relation": "HCC相关改变",
+      "tail": "HCC中约5-10%存在KRAS/NRAS突变",
+      "source": "基因组学研究",
+      "evidence": "RAS通路激活与靶向治疗耐药相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "MET扩增",
+      "relation": "HCC发生率",
+      "tail": "约2-5%",
+      "source": "临床研究数据",
+      "evidence": "MET扩增是HCC靶向治疗耐药机制之一",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "FGFR异常",
+      "relation": "HCC发生率",
+      "tail": "约10-15%",
+      "source": "基因组学研究",
+      "evidence": "FGFR融合或突变可成为治疗靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "VEGF/VEGFR通路",
+      "relation": "HCC血管生成",
+      "tail": "HCC是典型富血管肿瘤，VEGF高表达与预后相关",
+      "source": "临床研究",
+      "evidence": "抗血管生成是HCC靶向治疗核心机制",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95
+    },
+    {
+      "head": "PD-1/PD-L1通路",
+      "relation": "HCC免疫逃逸",
+      "tail": "PD-L1在HCC组织中表达，与T细胞耗竭相关",
+      "source": "免疫治疗研究",
+      "evidence": "PD-1/PD-L1是HCC免疫治疗的核心靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95,
+      "pmid": "28402248"
+    },
+    {
+      "head": "Treg细胞",
+      "relation": "HCC免疫微环境",
+      "tail": "HCC组织中Treg浸润增加，促进免疫逃逸",
+      "source": "肿瘤免疫学研究",
+      "evidence": "Treg与HCC预后不良相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "MDSC",
+      "relation": "HCC免疫抑制",
+      "tail": "髓源性抑制细胞在HCC患者外周血中升高",
+      "source": "肿瘤免疫学研究",
+      "evidence": "MDSC与HCC免疫治疗疗效负相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "肿瘤突变负荷（TMB）",
+      "relation": "HCC水平",
+      "tail": "中位TMB较低，约3-10 mut/Mb",
+      "source": "临床研究数据",
+      "evidence": "HCC整体TMB低于黑色素瘤等免疫治疗敏感肿瘤",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "MSI-H/dMMR",
+      "relation": "HCC发生率",
+      "tail": "罕见，<2%",
+      "source": "临床研究数据",
+      "evidence": "MSI-H HCC可从免疫治疗获益",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "28548155"
+    },
+    {
+      "head": "AFP",
+      "relation": "诊断价值",
+      "tail": "≥400 ng/mL具有较高特异性，<20% HCC仅AFP升高",
+      "source": "CSCO 2024指南",
+      "evidence": "AFP是HCC最常用的血清标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "AFP-L3%",
+      "relation": "诊断意义",
+      "tail": "AFP岩藻糖基化比例，特异性高于总AFP",
+      "source": "临床研究",
+      "evidence": "AFP-L3%对HCC诊断特异性更高",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "PIVKA-II（异常凝血酶原）",
+      "relation": "诊断价值",
+      "tail": "与AFP互补，提高诊断率至80-90%",
+      "source": "CSCO 2024指南",
+      "evidence": "PIVKA-II是HCC辅助诊断标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "GPC3（磷脂酰肌醇蛋白聚糖3）",
+      "relation": "诊断价值",
+      "tail": "HCC组织高表达，血清GPC3对HCC诊断有参考价值",
+      "source": "临床研究",
+      "evidence": "GPC3是HCC相对特异的肿瘤标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "AFP动态变化",
+      "relation": "疗效监测",
+      "tail": "治疗后AFP下降提示治疗有效，持续升高提示进展",
+      "source": "CSCO 2024指南",
+      "evidence": "AFP动态监测有助于评估治疗疗效",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "循环肿瘤DNA（ctDNA）",
+      "relation": "HCC应用",
+      "tail": "可检测基因突变，监测治疗反应和耐药",
+      "source": "液体活检研究",
+      "evidence": "ctDNA在HCC中的应用正在探索中",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "外泌体miRNA",
+      "relation": "HCC早诊价值",
+      "tail": "特定miRNA组合可辅助HCC早期诊断",
+      "source": "基础研究",
+      "evidence": "外泌体miRNA是有前景的HCC液体活检标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "中性粒细胞/淋巴细胞比值（NLR）",
+      "relation": "预后价值",
+      "tail": "NLR升高与HCC不良预后相关",
+      "source": "临床研究",
+      "evidence": "NLR是HCC简便的预后生物标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "血小板/淋巴细胞比值（PLR）",
+      "relation": "预后价值",
+      "tail": "PLR升高与HCC不良预后相关",
+      "source": "临床研究",
+      "evidence": "PLR可作为HCC预后参考指标",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "ARID1A突变",
+      "relation": "HCC发生率",
+      "tail": "约10-15%",
+      "source": "TCGA-HCC数据",
+      "evidence": "ARID1A是染色质重塑相关基因",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85,
+      "pmid": "27080225"
+    },
+    {
+      "head": "TSC1/TSC2突变",
+      "relation": "HCC发生率",
+      "tail": "约3-5%",
+      "source": "基因组学研究",
+      "evidence": "TSC1/TSC2突变激活mTOR通路",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "NTRK融合",
+      "relation": "HCC发生率",
+      "tail": "非常罕见，<1%",
+      "source": "临床研究",
+      "evidence": "NTRK抑制剂对NTRK融合HCC可能有效",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.75
+    },
+    {
+      "head": "BAP1突变",
+      "relation": "HCC发生率",
+      "tail": "约5-10%",
+      "source": "TCGA-HCC数据",
+      "evidence": "BAP1是抑癌基因，与预后相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85,
+      "pmid": "27080225"
+    },
+    {
+      "head": "RB1突变",
+      "relation": "HCC发生率",
+      "tail": "约5-10%",
+      "source": "TCGA-HCC数据",
+      "evidence": "RB1突变与HCC去分化相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "CDKN2A/B缺失",
+      "relation": "HCC发生率",
+      "tail": "约10-15%",
+      "source": "TCGA-HCC数据",
+      "evidence": "CDKN2A/B缺失与HCC预后不良相关",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85,
+      "pmid": "27080225"
+    },
+    {
+      "head": "VEGFtrap",
+      "relation": "作用机制",
+      "tail": "阿柏西普是VEGF Fc融合蛋白，捕获循环VEGF",
+      "source": "临床前研究",
+      "evidence": "VEGFtrap阻断血管生成配体结合",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "TGF-β通路",
+      "relation": "HCC免疫微环境",
+      "tail": "TGF-β高表达促进免疫抑制和肿瘤进展",
+      "source": "基础研究",
+      "evidence": "TGF-β是HCC潜在治疗靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "Wnt通路激活预测",
+      "relation": "免疫治疗疗效",
+      "tail": "Wnt通路激活的HCC对PD-1抑制剂敏感性较低",
+      "source": "临床研究",
+      "evidence": "Wnt激活是免疫治疗耐药预测标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "ctDNA甲基化",
+      "relation": "HCC早诊",
+      "tail": "特定基因甲基化模式可辅助HCC早期诊断",
+      "source": "液体活检研究",
+      "evidence": "ctDNA甲基化检测有潜力用于HCC筛查",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC肿瘤微环境分类",
+      "relation": "免疫炎症型（免疫热肿瘤）",
+      "tail": "高T细胞浸润，PD-L1高表达，对免疫治疗反应好",
+      "source": "肿瘤免疫学研究",
+      "evidence": "免疫热肿瘤对ICI治疗更敏感",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC肿瘤微环境分类",
+      "relation": "免疫沙漠型（免疫冷肿瘤）",
+      "tail": "低T细胞浸润，对免疫治疗反应差",
+      "source": "肿瘤免疫学研究",
+      "evidence": "免疫冷肿瘤需联合治疗策略",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC肿瘤微环境分类",
+      "relation": "免疫排除型",
+      "tail": "T细胞存在于肿瘤边缘，无法浸润肿瘤实质",
+      "source": "肿瘤免疫学研究",
+      "evidence": "免疫排除型可通过联合治疗改善",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90
+    },
+    {
+      "head": "TIM-3",
+      "relation": "HCC免疫治疗靶点",
+      "tail": "T细胞耗竭标志物，与PD-1共表达",
+      "source": "免疫治疗研究",
+      "evidence": "TIM-3是HCC新兴免疫治疗靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "LAG-3",
+      "relation": "HCC免疫治疗靶点",
+      "tail": "T细胞抑制性受体，与PD-1共表达",
+      "source": "免疫治疗研究",
+      "evidence": "LAG-3是HCC新兴免疫治疗靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "VISTA",
+      "relation": "HCC免疫治疗靶点",
+      "tail": "T细胞负性调节分子",
+      "source": "基础研究",
+      "evidence": "VISTA在HCC免疫微环境中高表达",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "BTLA",
+      "relation": "HCC免疫治疗靶点",
+      "tail": "B/T细胞衰减器，免疫检查点分子",
+      "source": "基础研究",
+      "evidence": "BTLA在HCC中与PD-1协同抑制T细胞",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "CSF-1R",
+      "relation": "HCC靶点",
+      "tail": "CSF-1R抑制剂可调控肿瘤相关巨噬细胞",
+      "source": "临床前研究",
+      "evidence": "CSF-1R是HCC联合治疗潜在靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.80
+    },
+    {
+      "head": "CD47/SIRPα轴",
+      "relation": "HCC免疫逃逸",
+      "tail": "CD47是'别吃我'信号，抑制巨噬细胞吞噬",
+      "source": "基础研究",
+      "evidence": "CD47是HCC潜在治疗靶点",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC肝素酶（HPSE）",
+      "relation": "预后价值",
+      "tail": "HPSE高表达与HCC转移和不良预后相关",
+      "source": "临床研究",
+      "evidence": "HPSE是HCC转移相关标志物",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "CXCL12/CXCR4轴",
+      "relation": "HCC转移",
+      "tail": "促进HCC细胞侵袭和转移",
+      "source": "基础研究",
+      "evidence": "CXCR4抑制剂可抑制HCC转移",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC基因表达谱",
+      "relation": "免疫相关基因signature",
+      "tail": "与免疫治疗疗效相关的基因表达模式",
+      "source": "临床研究",
+      "evidence": "免疫基因signature可预测ICI疗效",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.85
+    },
+    {
+      "head": "TP53突变预测",
+      "relation": "预后价值",
+      "tail": "TP53突变HCC预后较差",
+      "source": "TCGA-HCC数据",
+      "evidence": "TP53突变是HCC不良预后因素",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.90,
+      "pmid": "27080225"
+    },
+    {
+      "head": "HBV DNA整合",
+      "relation": "HCC发生机制",
+      "tail": "HBV DNA可整合入宿主基因组，导致插入突变",
+      "source": "HBV相关HCC研究",
+      "evidence": "HBV整合是HBV-HCC重要致癌机制",
+      "domain": "molecular_biology_biomarkers",
+      "confidence": 0.95
+    }
+  ]
+}

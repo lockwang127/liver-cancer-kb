@@ -1,0 +1,478 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌临床试验数据知识图谱",
+  "domain": "clinical_trials",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "IMbrave150研究",
+      "relation": "研究设计",
+      "tail": "阿替利珠单抗+贝伐珠单抗 vs 索拉非尼一线治疗晚期HCC",
+      "source": "IMbrave150研究",
+      "evidence": "全球多中心III期随机对照研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "IMbrave150研究",
+      "relation": "主要终点",
+      "tail": "OS（总生存）和PFS（无进展生存）双主要终点",
+      "source": "IMbrave150研究",
+      "evidence": "阿替利珠单抗+贝伐珠单抗组OS和PFS均显著优于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "IMbrave150研究",
+      "relation": "中位OS结果",
+      "tail": "19.2个月 vs 13.4个月（索拉非尼）",
+      "source": "IMbrave150研究",
+      "evidence": "T+A方案显著延长OS约6个月",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "IMbrave150研究",
+      "relation": "中位PFS结果",
+      "tail": "6.9个月 vs 4.3个月（索拉非尼）",
+      "source": "IMbrave150研究",
+      "evidence": "T+A方案PFS获益显著",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "IMbrave150中国亚组",
+      "relation": "OS结果",
+      "tail": "中位OS 24.0个月 vs 11.4个月（索拉非尼）",
+      "source": "IMbrave150中国亚组分析",
+      "evidence": "中国亚组获益更显著",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33349662"
+    },
+    {
+      "head": "HIMALAYA研究",
+      "relation": "研究设计",
+      "tail": "度伐利尤单抗+替西木单抗（STRIDE方案）vs 度伐利尤单抗 vs 索拉非尼",
+      "source": "HIMALAYA研究",
+      "evidence": "III期随机对照研究探索双免疫联合",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "HIMALAYA研究",
+      "relation": "STRIDE方案OS",
+      "tail": "中位OS 16.4个月 vs 13.8个月（索拉非尼）",
+      "source": "HIMALAYA研究",
+      "evidence": "STRIDE方案显著改善OS",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "HIMALAYA研究",
+      "relation": "度伐利尤单抗单药",
+      "tail": "非劣效于索拉非尼，中位OS 16.6个月",
+      "source": "HIMALAYA研究",
+      "evidence": "度伐利尤单抗单药不劣于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "ORIENT-32研究",
+      "relation": "研究设计",
+      "tail": "信迪利单抗+贝伐珠单抗类似物 vs 索拉非尼一线治疗晚期HCC",
+      "source": "ORIENT-32研究",
+      "evidence": "中国原研PD-1抑制剂联合抗VEGF III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33212489"
+    },
+    {
+      "head": "ORIENT-32研究",
+      "relation": "主要终点OS",
+      "tail": "中位OS 尚未达到 vs 10.4个月（索拉非尼），HR=0.57",
+      "source": "ORIENT-32研究",
+      "evidence": "信迪利单抗联合方案OS获益显著",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33212489"
+    },
+    {
+      "head": "LEAP-002研究",
+      "relation": "研究设计",
+      "tail": "仑伐替尼+帕博利珠单抗 vs 仑伐替尼+安慰剂一线治疗晚期HCC",
+      "source": "LEAP-002研究",
+      "evidence": "III期随机对照研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "36136996"
+    },
+    {
+      "head": "LEAP-002研究",
+      "relation": "研究结果",
+      "tail": "PFS显著改善（14.4个月 vs 11.1个月），但OS未达统计学差异",
+      "source": "LEAP-002研究",
+      "evidence": "仑伐替尼+帕博利珠单抗 PFS获益但OS未显著",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "36136996"
+    },
+    {
+      "head": "RESCUE研究",
+      "relation": "研究设计",
+      "tail": "卡瑞利珠单抗+阿帕替尼（双艾方案）一线/二线治疗晚期HCC",
+      "source": "RESCUE研究",
+      "evidence": "II期开放标签多中心研究",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33241522"
+    },
+    {
+      "head": "RESCUE研究一线",
+      "relation": "ORR",
+      "tail": "34%（CR 2%，PR 32%）",
+      "source": "RESCUE研究",
+      "evidence": "双艾方案一线治疗ORR达34%",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33241522"
+    },
+    {
+      "head": "RESCUE研究一线",
+      "relation": "DCR",
+      "tail": "77%",
+      "source": "RESCUE研究",
+      "evidence": "双艾方案一线DCR达77%",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33241522"
+    },
+    {
+      "head": "RESCUE研究二线",
+      "relation": "ORR",
+      "tail": "23%",
+      "source": "RESCUE研究",
+      "evidence": "双艾方案二线治疗ORR 23%",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33241522"
+    },
+    {
+      "head": "ZGDH3研究",
+      "relation": "研究设计",
+      "tail": "多纳非尼 vs 索拉非尼一线治疗晚期HCC",
+      "source": "ZGDH3研究",
+      "evidence": "中国原研多纳非尼III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33989081"
+    },
+    {
+      "head": "ZGDH3研究",
+      "relation": "主要终点OS",
+      "tail": "中位OS 21.7个月 vs 19.2个月（索拉非尼），非劣效性成立",
+      "source": "ZGDH3研究",
+      "evidence": "多纳非尼OS非劣效于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33989081"
+    },
+    {
+      "head": "ZGDH3研究",
+      "relation": "安全性优势",
+      "tail": "≥3级不良反应发生率显著低于索拉非尼（37% vs 50%）",
+      "source": "ZGDH3研究",
+      "evidence": "多纳非尼安全性优于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.90,
+      "pmid": "33989081"
+    },
+    {
+      "head": "REFLECT研究",
+      "relation": "研究设计",
+      "tail": "仑伐替尼 vs 索拉非尼一线治疗晚期HCC",
+      "source": "REFLECT研究",
+      "evidence": "仑伐替尼III期非劣效性研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "REFLECT研究",
+      "relation": "主要终点OS",
+      "tail": "中位OS 13.6个月 vs 12.3个月（非劣效性成立）",
+      "source": "REFLECT研究",
+      "evidence": "仑伐替尼OS非劣效于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "REFLECT研究",
+      "relation": "PFS优势",
+      "tail": "中位PFS 7.4个月 vs 3.7个月（仑伐替尼优效）",
+      "source": "REFLECT研究",
+      "evidence": "仑伐替尼PFS显著优于索拉非尼",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "REFLECT研究",
+      "relation": "ORR优势",
+      "tail": "24% vs 9%（仑伐替尼优效）",
+      "source": "REFLECT研究",
+      "evidence": "仑伐替尼ORR是索拉非尼近3倍",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "SHARP研究",
+      "relation": "研究设计",
+      "tail": "索拉非尼 vs 安慰剂一线治疗晚期HCC",
+      "source": "SHARP研究",
+      "evidence": "索拉非尼注册III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "18402401"
+    },
+    {
+      "head": "SHARP研究",
+      "relation": "中位OS",
+      "tail": "10.7个月 vs 7.9个月（索拉非尼组显著延长）",
+      "source": "SHARP研究",
+      "evidence": "索拉非尼是首个证实OS获益的HCC靶向药",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "18402401"
+    },
+    {
+      "head": "RESORCE研究",
+      "relation": "研究设计",
+      "tail": "瑞戈非尼 vs 安慰剂二线治疗晚期HCC（索拉非尼治疗后）",
+      "source": "RESORCE研究",
+      "evidence": "瑞戈非尼III期注册研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "28375888"
+    },
+    {
+      "head": "RESORCE研究",
+      "relation": "中位OS",
+      "tail": "10.6个月 vs 7.8个月（瑞戈非尼组显著改善）",
+      "source": "RESORCE研究",
+      "evidence": "瑞戈非尼是HCC标准二线治疗",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "28375888"
+    },
+    {
+      "head": "CELESTIAL研究",
+      "relation": "研究设计",
+      "tail": "卡博替尼 vs 安慰剂二线/三线治疗晚期HCC",
+      "source": "CELESTIAL研究",
+      "evidence": "卡博替尼III期注册研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "30442313"
+    },
+    {
+      "head": "CELESTIAL研究",
+      "relation": "中位OS",
+      "tail": "10.2个月 vs 8.0个月（卡博替尼显著改善）",
+      "source": "CELESTIAL研究",
+      "evidence": "卡博替尼二/三线治疗OS获益",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "30442313"
+    },
+    {
+      "head": "REACH-2研究",
+      "relation": "研究设计",
+      "tail": "雷莫西尤单抗 vs 安慰剂二线治疗AFP≥400 ng/mL的晚期HCC",
+      "source": "REACH-2研究",
+      "evidence": "首个基于生物标志物富集的HCC III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31033980"
+    },
+    {
+      "head": "REACH-2研究",
+      "relation": "中位OS",
+      "tail": "8.5个月 vs 7.3个月（雷莫西尤单抗显著改善）",
+      "source": "REACH-2研究",
+      "evidence": "雷莫西尤单抗是AFP≥400患者二线选择",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "31033980"
+    },
+    {
+      "head": "CheckMate-040研究",
+      "relation": "研究设计",
+      "tail": "纳武利尤单抗治疗晚期HCC一线/二线",
+      "source": "CheckMate-040研究",
+      "evidence": "纳武利尤单抗I/II期注册研究",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "28402248"
+    },
+    {
+      "head": "CheckMate-040研究",
+      "relation": "二线ORR",
+      "tail": "14-20%",
+      "source": "CheckMate-040研究",
+      "evidence": "纳武利尤单抗单药HCC疗效",
+      "domain": "clinical_trials",
+      "confidence": 0.95,
+      "pmid": "28402248"
+    },
+    {
+      "head": "LAUNCH研究",
+      "relation": "研究设计",
+      "tail": "TACE+仑伐替尼 vs TACE一线治疗中期HCC",
+      "source": "LAUNCH研究",
+      "evidence": "TACE联合靶向治疗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "35624432"
+    },
+    {
+      "head": "LAUNCH研究",
+      "relation": "中位OS",
+      "tail": "17.1个月 vs 11.5个月（TACE+仑伐替尼组显著改善）",
+      "source": "LAUNCH研究",
+      "evidence": "TACE+仑伐替尼显著延长OS",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "35624432"
+    },
+    {
+      "head": "CARES-005研究",
+      "relation": "研究设计",
+      "tail": "TACE+卡瑞利珠单抗+阿帕替尼 vs TACE治疗中期HCC",
+      "source": "CARES-005研究/2025 ASCO-GI",
+      "evidence": "TACE联合免疫+靶向III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85
+    },
+    {
+      "head": "EMERALD-1研究",
+      "relation": "研究设计",
+      "tail": "TACE+度伐利尤单抗±贝伐珠单抗 vs TACE治疗中期HCC",
+      "source": "EMERALD-1研究",
+      "evidence": "TACE联合免疫治疗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85
+    },
+    {
+      "head": "LEAP-012研究",
+      "relation": "研究设计",
+      "tail": "TACE+仑伐替尼+帕博利珠单抗 vs TACE+安慰剂中期HCC",
+      "source": "LEAP-012研究",
+      "evidence": "TACE联合靶向+免疫III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85
+    },
+    {
+      "head": "CheckMate-9DX研究",
+      "relation": "研究设计",
+      "tail": "纳武利尤单抗 vs 安慰剂辅助治疗高危HCC术后患者",
+      "source": "CheckMate-9DX研究",
+      "evidence": "HCC辅助治疗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.80
+    },
+    {
+      "head": "IMbrave050研究",
+      "relation": "研究设计",
+      "tail": "阿替利珠单抗+贝伐珠单抗 vs 主动监测辅助治疗高危HCC术后患者",
+      "source": "IMbrave050研究",
+      "evidence": "HCC辅助治疗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85
+    },
+    {
+      "head": "KEYNOTE-240研究",
+      "relation": "研究设计",
+      "tail": "帕博利珠单抗 vs 安慰剂二线治疗晚期HCC",
+      "source": "KEYNOTE-240研究",
+      "evidence": "帕博利珠单抗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.90
+    },
+    {
+      "head": "KEYNOTE-240研究",
+      "relation": "结果",
+      "tail": "PFS改善（3.8个月 vs 1.8个月），OS未达统计学差异",
+      "source": "KEYNOTE-240研究",
+      "evidence": "帕博利珠单抗二线PFS获益但OS未达终点",
+      "domain": "clinical_trials",
+      "confidence": 0.90
+    },
+    {
+      "head": "S-TRAC研究",
+      "relation": "研究设计",
+      "tail": "索拉非尼 vs 安慰剂辅助治疗HCC术后高危患者",
+      "source": "STORM研究（S-TRAC亚组分析）",
+      "evidence": "HCC辅助靶向治疗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "25459676"
+    },
+    {
+      "head": "STORM研究",
+      "relation": "主要终点DFS",
+      "tail": "索拉非尼组DFS未显著优于安慰剂组",
+      "source": "STORM研究",
+      "evidence": "索拉非尼辅助治疗未能降低复发",
+      "domain": "clinical_trials",
+      "confidence": 0.85,
+      "pmid": "25459676"
+    },
+    {
+      "head": "RATIONALE-301研究",
+      "relation": "研究设计",
+      "tail": "替雷利珠单抗 vs 索拉非尼一线治疗晚期HCC",
+      "source": "RATIONALE-301研究",
+      "evidence": "替雷利珠单抗III期研究",
+      "domain": "clinical_trials",
+      "confidence": 0.85
+    },
+    {
+      "head": "SHR-1210研究",
+      "relation": "研究设计",
+      "tail": "卡瑞利珠单抗二线治疗晚期HCC II期研究",
+      "source": "SHR-1210研究",
+      "evidence": "卡瑞利珠单抗中国注册研究",
+      "domain": "clinical_trials",
+      "confidence": 0.90
+    },
+    {
+      "head": "NCT03211416研究",
+      "relation": "研究设计",
+      "tail": "HAIC FOLFOX vs TACE治疗门脉癌栓HCC",
+      "source": "多中心随机对照研究",
+      "evidence": "HAIC vs TACE头对头比较",
+      "domain": "clinical_trials",
+      "confidence": 0.90
+    },
+    {
+      "head": "HEPASTRA研究",
+      "relation": "研究设计",
+      "tail": "度伐利尤单抗+替西木单抗 vs 度伐利尤单抗新辅助治疗可切除HCC",
+      "source": "HEPASTRA研究",
+      "evidence": "HCC免疫新辅助治疗探索",
+      "domain": "clinical_trials",
+      "confidence": 0.80
+    }
+  ]
+}

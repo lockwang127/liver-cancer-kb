@@ -1,0 +1,371 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌新靶点与新药研发知识图谱",
+  "domain": "new_targets_drug_development",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CTLA-4抑制剂",
+      "tail": "替西木单抗（Imjudo）已获FDA批准联合度伐利尤单抗用于HCC一线",
+      "source": "HIMALAYA研究/FDA批准",
+      "evidence": "CTLA-4是HCC有效治疗靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "TIGIT抑制剂",
+      "tail": "Tiragolumab等TIGIT抑制剂正在HCC中探索",
+      "source": "临床试验NCT04812548",
+      "evidence": "TIGIT是新兴免疫检查点靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "LAG-3抑制剂",
+      "tail": "Relatlimab等LAG-3抑制剂正在探索HCC疗效",
+      "source": "早期临床研究",
+      "evidence": "LAG-3是免疫治疗新靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "TIM-3抑制剂",
+      "tail": "TIM-3抑制剂单药或联合PD-1抑制剂正在研究中",
+      "source": "早期临床研究",
+      "evidence": "TIM-3是T细胞耗竭标志物",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "VEGF/VEGFR通路新药",
+      "tail": "雷莫芦单抗（已获批）、阿柏西普等抗血管生成药物",
+      "source": "临床研究",
+      "evidence": "VEGF通路仍是HCC核心靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "FGFR抑制剂",
+      "tail": "Pemigatinib（胆管癌已获批），HCC中正在探索",
+      "source": "FIGHT-202研究",
+      "evidence": "FGFR异常HCC可从FGFR抑制剂获益",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "MET抑制剂",
+      "tail": "Tepotinib、Capmatinib等MET抑制剂正在HCC中探索",
+      "source": "临床前/早期临床研究",
+      "evidence": "MET扩增是HCC潜在治疗靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "IDH1抑制剂",
+      "tail": "Ivosidenib等IDH1抑制剂在胆管癌已获批，HCC中探索",
+      "source": "ClarIDHy研究",
+      "evidence": "IDH1突变HCC可能从IDH1抑制剂获益",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "c-MET ADC",
+      "tail": "Telisotuzumab vedotin等抗体偶联药物正在HCC中探索",
+      "source": "早期临床研究",
+      "evidence": "ADC是HCC新药研发方向",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "TGF-β抑制剂",
+      "tail": "Galunisertib等TGF-β抑制剂与免疫治疗联合正在探索",
+      "source": "临床前研究",
+      "evidence": "TGF-β调控肿瘤免疫微环境",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CSF-1R抑制剂",
+      "tail": "PLX8394等CSF-1R抑制剂调控肿瘤相关巨噬细胞",
+      "source": "临床前研究",
+      "evidence": "CSF-1R是免疫治疗联合靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CD47/SIRPα抑制剂",
+      "tail": "Magrolimab等CD47抑制剂正在HCC中探索",
+      "source": "早期临床研究",
+      "evidence": "CD47是别吃我信号",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CCR4抑制剂",
+      "tail": "Mogamulizumab调控Treg正在研究中",
+      "source": "临床前研究",
+      "evidence": "CCR4参与Treg募集",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CXCR4抑制剂",
+      "tail": "Balixafortide等CXCR4抑制剂正在HCC中探索",
+      "source": "早期临床研究",
+      "evidence": "CXCR4参与HCC转移",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "NTRK抑制剂",
+      "tail": "拉罗替尼、恩曲替尼对NTRK融合HCC可能有效",
+      "source": "篮子试验",
+      "evidence": "NTRK融合虽罕见但有靶向药物可用",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "BRAF抑制剂",
+      "tail": "达拉非尼+曲美替尼在BRAF突变HCC中探索",
+      "source": "临床前研究",
+      "evidence": "BRAF突变HCC可能从BRAF抑制剂获益",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CAR-T细胞治疗",
+      "tail": "GPC3 CAR-T正在HCC中探索，早期结果显示一定疗效",
+      "source": "早期临床研究",
+      "evidence": "CAR-T是HCC细胞治疗方向",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "TCR-T细胞治疗",
+      "tail": "HBV特异性TCR-T在HBV相关HCC中探索",
+      "source": "临床研究",
+      "evidence": "TCR-T利用HBV抗原靶向HCC",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "肿瘤疫苗",
+      "tail": "新抗原疫苗、HBV疫苗等在HCC辅助治疗中探索",
+      "source": "临床研究",
+      "evidence": "肿瘤疫苗是HCC免疫治疗方向",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "溶瘤病毒",
+      "tail": "JX-594等溶瘤病毒在HCC中探索",
+      "source": "临床前/早期临床研究",
+      "evidence": "溶瘤病毒直接杀伤肿瘤并激活免疫",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "mTOR抑制剂",
+      "tail": "依维莫司等mTOR抑制剂在HCC中有一定活性",
+      "source": "临床研究",
+      "evidence": "PI3K/AKT/mTOR通路在HCC中异常激活",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "EZH2抑制剂",
+      "tail": "Tazemetostat等EZH2抑制剂正在HCC中探索",
+      "source": "临床前研究",
+      "evidence": "EZH2参与HCC表观遗传调控",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "HDAC抑制剂",
+      "tail": "帕比司他等HDAC抑制剂与免疫治疗联合正在探索",
+      "source": "临床前研究",
+      "evidence": "HDAC抑制剂可增强免疫应答",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "AKT抑制剂",
+      "tail": "Ipatasertib等AKT抑制剂正在HCC中探索",
+      "source": "临床研究",
+      "evidence": "AKT是PI3K通路关键分子",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "PRMT5抑制剂",
+      "tail": "新型PRMT5抑制剂正在实体瘤中探索",
+      "source": "早期临床研究",
+      "evidence": "PRMT5参与肿瘤代谢调控",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "叶酸受体ADC",
+      "tail": "MIRAZIT等叶酸受体靶向ADC正在研究中",
+      "source": "临床前研究",
+      "evidence": "叶酸受体在HCC中高表达",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "双特异性抗体",
+      "tail": "PD-L1/TGF-β双抗（如SHR-1701）在HCC中探索",
+      "source": "临床研究",
+      "evidence": "双特异性抗体同时靶向两个靶点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "PD-1/CTLA-4双抗",
+      "tail": "Cadonilimab（AK104）等双抗正在HCC中探索",
+      "source": "临床研究",
+      "evidence": "PD-1/CTLA-4双抗增强抗肿瘤免疫",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "VEGF/TGF-β双抗",
+      "tail": "BI 836880等双抗正在实体瘤中探索",
+      "source": "早期临床研究",
+      "evidence": "同时靶向血管生成和免疫抑制",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.75
+    },
+    {
+      "head": "HCC联合治疗策略",
+      "relation": "靶向+免疫",
+      "tail": "T+A、LEAP等方案已获批，更多组合正在探索",
+      "source": "临床研究",
+      "evidence": "靶向+免疫是HCC联合治疗核心策略",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC联合治疗策略",
+      "relation": "免疫+免疫",
+      "tail": "D+T、PD-1+CTLA-4等双免疫联合已获批",
+      "source": "HIMALAYA研究",
+      "evidence": "双免疫联合扩大免疫应答",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "HCC联合治疗策略",
+      "relation": "局部+系统治疗",
+      "tail": "TACE+靶向/免疫、HAIC+靶向/免疫显示协同作用",
+      "source": "多中心临床研究",
+      "evidence": "局部+系统联合是中期HCC研究热点",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC新药研发方向",
+      "relation": "辅助治疗",
+      "tail": "IMbrave050等研究探索辅助治疗以降低术后复发",
+      "source": "III期临床研究",
+      "evidence": "辅助治疗是新药研发重要方向",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC新药研发方向",
+      "relation": "新辅助治疗",
+      "tail": "免疫新辅助治疗探索转化切除可能性",
+      "source": "II期临床研究",
+      "evidence": "新辅助治疗扩大手术适应证",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC耐药机制研究",
+      "relation": "VEGF通路旁路激活",
+      "tail": "FGF上调、ANGPTL4表达增加导致抗血管生成耐药",
+      "source": "基础研究",
+      "evidence": "了解耐药机制指导后续治疗策略",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC耐药机制研究",
+      "relation": "免疫逃逸",
+      "tail": "T细胞耗竭、 immunosuppressive微环境导致免疫治疗耐药",
+      "source": "临床研究",
+      "evidence": "免疫微环境重塑是克服耐药关键",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC精准医学",
+      "relation": "分子分型指导治疗",
+      "tail": "基于基因组学特征选择靶向/免疫治疗",
+      "source": "篮子试验研究",
+      "evidence": "分子标志物指导HCC精准治疗",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "DLL3靶点",
+      "tail": "DLL3 ADC（如Rova-T）在神经内分泌分化HCC中探索",
+      "source": "临床前研究",
+      "evidence": "DLL3在部分HCC中表达",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC新靶点研发",
+      "relation": "CLDN18.2靶点",
+      "tail": "CLDN18.2 ADC在CLDN18.2阳性HCC中探索",
+      "source": "临床前研究",
+      "evidence": "CLDN18.2在部分HCC中表达",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.70
+    },
+    {
+      "head": "HCC液体活检",
+      "relation": "ctDNA应用",
+      "tail": "ctDNA可监测治疗反应和耐药突变",
+      "source": "临床研究",
+      "evidence": "液体活检指导HCC精准治疗",
+      "domain": "new_targets_drug_development",
+      "confidence": 0.80
+    }
+  ]
+}

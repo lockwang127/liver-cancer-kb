@@ -1,0 +1,616 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "CSCO 2024肝癌诊疗指南补充知识图谱",
+  "domain": "csco_guideline",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "阿替利珠单抗+贝伐珠单抗（T+A方案）",
+      "relation": "一线适应证",
+      "tail": "不可切除HCC，Child-Pugh A级，BCLC C期或B期不适合TACE",
+      "source": "IMbrave150研究/CSCO 2024指南",
+      "evidence": "IMbrave150研究：OS 19.2个月 vs 13.4个月（索拉非尼），PFS 6.9个月",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "信迪利单抗+贝伐珠单抗类似物",
+      "relation": "ORIENT-32研究结果",
+      "tail": "一线治疗晚期HCC，PFS和OS显著获益",
+      "source": "ORIENT-32研究/CSCO 2024指南",
+      "evidence": "信迪利单抗联合贝伐珠单抗类似物对比索拉非尼，中位OS延长约4.5个月",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "33212489"
+    },
+    {
+      "head": "度伐利尤单抗+替西木单抗",
+      "relation": "联合方案简称",
+      "tail": "D+T方案，PD-L1+CTLA-4双免疫检查点抑制剂",
+      "source": "HIMALAYA研究/CSCO 2024指南",
+      "evidence": "HIMALAYA研究：STRIDE方案（单次替西木单抗+度伐利尤单抗）对比索拉非尼，OS显著延长",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "HIMALAYA研究",
+      "relation": "STRIDE方案OS获益",
+      "tail": "中位OS 16.4个月 vs 13.8个月（索拉非尼）",
+      "source": "HIMALAYA研究",
+      "evidence": "双免疫联合方案在晚期HCC一线治疗中显示出生存获益",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "35029198"
+    },
+    {
+      "head": "卡瑞利珠单抗+阿帕替尼（双艾方案）",
+      "relation": "RESCUE研究适应证",
+      "tail": "晚期HCC一线/二线治疗",
+      "source": "RESCUE研究/CSCO 2024指南",
+      "evidence": "RESCUE研究：一线ORR 34%，DCR 77%，二线ORR 23%",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "33241522"
+    },
+    {
+      "head": "仑伐替尼+帕博利珠单抗",
+      "relation": "LEAP-002研究结果",
+      "tail": "晚期HCC一线治疗，PFS获益但OS未达统计学差异",
+      "source": "LEAP-002研究/CSCO 2024指南",
+      "evidence": "LEAP-002研究：仑伐替尼+帕博利珠单抗 vs 仑伐替尼+安慰剂，PFS改善但OS未显著差异",
+      "domain": "csco_guideline",
+      "confidence": 0.85,
+      "pmid": "36136996"
+    },
+    {
+      "head": "瑞戈非尼",
+      "relation": "二线适应证",
+      "tail": "索拉非尼治疗失败后晚期HCC",
+      "source": "RESORCE研究/CSCO 2024指南",
+      "evidence": "RESORCE研究：瑞戈非尼 vs 安慰剂，中位OS 10.6个月 vs 7.8个月",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "28375888"
+    },
+    {
+      "head": "卡博替尼",
+      "relation": "二线适应证",
+      "tail": "晚期HCC，索拉非尼治疗失败后",
+      "source": "CELESTIAL研究/CSCO 2024指南",
+      "evidence": "CELESTIAL研究：中位OS 10.2个月 vs 8.0个月（安慰剂）",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "30442313"
+    },
+    {
+      "head": "雷莫西尤单抗",
+      "relation": "二线适应证",
+      "tail": "AFP≥400 ng/mL的晚期HCC，索拉非尼治疗失败后",
+      "source": "REACH-2研究/CSCO 2024指南",
+      "evidence": "REACH-2研究：雷莫西尤单抗 vs 安慰剂，中位OS 8.5个月 vs 7.3个月",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31033980"
+    },
+    {
+      "head": "多纳非尼",
+      "relation": "一线适应证",
+      "tail": "晚期HCC，ZGDH3研究验证安全性更佳",
+      "source": "ZGDH3研究/CSCO 2024指南",
+      "evidence": "ZGDH3研究：多纳非尼 vs 索拉非尼，OS相当但安全性更好（≥3级不良反应更低）",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "33989081"
+    },
+    {
+      "head": "阿帕替尼",
+      "relation": "靶点",
+      "tail": "VEGFR2高选择性抑制剂",
+      "source": "CSCO 2024指南",
+      "evidence": "阿帕替尼通过高度选择性抑制VEGFR2发挥抗肿瘤作用",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "系统治疗推荐等级",
+      "relation": "I级推荐一线",
+      "tail": "T+A方案、信迪利单抗+贝伐珠单抗、度伐利尤单抗+替西木单抗、多纳非尼、仑伐替尼",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC系统治疗一线I级推荐方案",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "系统治疗推荐等级",
+      "relation": "II级推荐一线",
+      "tail": "卡瑞利珠单抗+阿帕替尼",
+      "source": "CSCO 2024指南",
+      "evidence": "双艾方案作为一线II级推荐",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "系统治疗推荐等级",
+      "relation": "二线推荐",
+      "tail": "瑞戈非尼、卡博替尼、雷莫西尤单抗、卡瑞利珠单抗、信迪利单抗",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC二线治疗推荐选择",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE治疗推荐等级",
+      "relation": "BCLC B期标准治疗",
+      "tail": "常规TACE（cTACE）或药物洗脱微球TACE（DEB-TACE）",
+      "source": "CSCO 2024指南",
+      "evidence": "中期HCC首选治疗，栓塞剂选择需根据患者情况个体化",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE联合靶向治疗",
+      "relation": "TACE+仑伐替尼",
+      "tail": "中期HCC可选方案，LAUNCH研究显示PFS和OS获益",
+      "source": "LAUNCH研究/CSCO 2024指南",
+      "evidence": "LAUNCH研究：TACE+仑伐替尼 vs TACE，中位OS 17.1个月 vs 11.5个月",
+      "domain": "csco_guideline",
+      "confidence": 0.85,
+      "pmid": "35624432"
+    },
+    {
+      "head": "TACE联合免疫治疗",
+      "relation": "CARES-005研究",
+      "tail": "TACE+卡瑞利珠单抗+阿帕替尼 vs TACE，中期HCC显著获益",
+      "source": "CARES-005研究/2025 ASCO-GI",
+      "evidence": "CARES-005研究在2025 ASCO-GI发布，TACE联合双艾方案显示生存获益",
+      "domain": "csco_guideline",
+      "confidence": 0.85
+    },
+    {
+      "head": "肝移植桥接治疗",
+      "relation": "适应证",
+      "tail": "符合米兰标准，等待移植时间预计>6个月",
+      "source": "CSCO 2024指南",
+      "evidence": "局部治疗（消融/TACE）作为桥接治疗控制肿瘤进展",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "早期HCC（CNLC Ia-Ib期）",
+      "relation": "根治性治疗选择",
+      "tail": "肝切除术、消融治疗（射频/微波）、肝移植",
+      "source": "CSCO 2024指南",
+      "evidence": "早期HCC可根据肿瘤特征和肝功能选择合适的根治性治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "中期HCC（CNLC IIa-IIb期）",
+      "relation": "标准治疗",
+      "tail": "TACE为主，部分患者可考虑联合系统治疗或手术切除",
+      "source": "CSCO 2024指南",
+      "evidence": "中期HCC以TACE为基础的综合治疗策略",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "晚期HCC（CNLC IIIa-IIIb期）",
+      "relation": "治疗策略",
+      "tail": "系统治疗为主，必要时联合局部治疗（介入/放疗）",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC需要多学科综合治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC IIIa期",
+      "relation": "定义",
+      "tail": "门脉主干或一级分支癌栓，或肝静脉主干癌栓",
+      "source": "CSCO 2024指南",
+      "evidence": "门脉癌栓是影响HCC预后的重要因素",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC IIIb期",
+      "relation": "定义",
+      "tail": "肝外转移（远处淋巴结、肺、骨、脑等转移）",
+      "source": "CSCO 2024指南",
+      "evidence": "远处转移是HCC晚期的标志",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "肝功能要求",
+      "tail": "Child-Pugh A级或B级但评分≤7分，ICG R15<30%",
+      "source": "CSCO 2024指南",
+      "evidence": "肝储备功能评估是肝切除术前重要评估内容",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "解剖性切除vs部分切除",
+      "tail": "解剖性切除可能降低术后复发，但需平衡肝功能",
+      "source": "CSCO 2024指南",
+      "evidence": "手术方式选择需根据肿瘤位置和肝功能综合考虑",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "腹腔镜肝切除术",
+      "relation": "适应证",
+      "tail": "经验丰富的中心可行腹腔镜肝切除，创伤小恢复快",
+      "source": "CSCO 2024指南",
+      "evidence": "微创手术在HCC治疗中的应用",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "射频消融（RFA）",
+      "relation": "肿瘤大小限制",
+      "tail": "单个肿瘤≤5cm，或2-3个肿瘤各≤3cm",
+      "source": "CSCO 2024指南",
+      "evidence": "RFA在小病灶治疗中效果可媲美手术切除",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "微波消融（MWA）",
+      "relation": "适应证",
+      "tail": "与RFA类似，适用于小病灶，消融范围更大更均匀",
+      "source": "CSCO 2024指南",
+      "evidence": "MWA在靠近大血管肿瘤治疗中更具优势",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "立体定向放疗（SBRT）",
+      "relation": "适应证",
+      "tail": "早期HCC（≤3个肿瘤，≤6cm），不适合手术/消融",
+      "source": "CSCO 2024指南/NCCN 2024",
+      "evidence": "SBRT是早期HCC非手术治疗的替代选择",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "肝动脉灌注化疗（HAIC）",
+      "relation": "适应证",
+      "tail": "门脉癌栓（VP3-4型）、TACE无效/抵抗的中期HCC",
+      "source": "CSCO 2024指南",
+      "evidence": "HAIC可作为TACE的补充或替代治疗选择",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HAIC方案",
+      "relation": "FOLFOX方案",
+      "tail": "奥沙利铂+氟尿嘧啶经肝动脉灌注",
+      "source": "CSCO 2024指南",
+      "evidence": "HAIC常用化疗方案为FOLFOX4或FOLFOX6",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "靶向治疗耐药机制",
+      "relation": "VEGFR旁路激活",
+      "tail": "MET扩增、HGF过表达是仑伐替尼耐药机制之一",
+      "source": "临床前研究/CSCO 2024指南",
+      "evidence": "MET扩增患者可能从MET抑制剂联合治疗中获益",
+      "domain": "csco_guideline",
+      "confidence": 0.85
+    },
+    {
+      "head": "免疫治疗疗效预测",
+      "relation": "生物标志物",
+      "tail": "PD-L1 TPS/CPS、肿瘤突变负荷（TMB）、MSI状态",
+      "source": "CSCO 2024指南",
+      "evidence": "多个生物标志物与免疫治疗疗效相关",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "免疫治疗假性进展",
+      "relation": "发生率",
+      "tail": "约5-10%患者可能出现假性进展",
+      "source": "免疫治疗相关文献",
+      "evidence": "假性进展表现为肿瘤先增大后缩小，需与真正进展鉴别",
+      "domain": "csco_guideline",
+      "confidence": 0.80
+    },
+    {
+      "head": "免疫相关不良反应（irAE）",
+      "relation": "常见irAE",
+      "tail": "免疫性肝炎、肺炎、甲状腺功能异常、皮疹、结肠炎",
+      "source": "CSCO 2024指南",
+      "evidence": "免疫治疗需要监测和治疗相关不良反应",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "irAE管理",
+      "relation": "激素使用原则",
+      "tail": "≥2级irAE需暂停免疫治疗，≥3级irAE需使用糖皮质激素",
+      "source": "CSCO 2024指南",
+      "evidence": "及时识别和处理irAE对保证治疗安全至关重要",
+      "domain": "csco_guidline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC合并门脉癌栓",
+      "relation": "治疗策略",
+      "tail": "多学科讨论，评估靶向/免疫联合治疗±局部治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "门脉癌栓影响治疗决策和预后",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC肝外转移",
+      "relation": "常见转移部位",
+      "tail": "肺（最常见）、骨、淋巴结、脑",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC需评估远处转移情况",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC骨转移",
+      "relation": "治疗方式",
+      "tail": "局部放疗、靶向/免疫治疗、系统性治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "骨转移需多学科综合治疗，预防病理性骨折",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC脑转移",
+      "relation": "治疗方式",
+      "tail": "手术/放疗（立体定向放疗/全脑放疗）、系统治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "脑转移预后较差，需积极局部治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "抗病毒治疗",
+      "relation": "HBV相关HCC",
+      "tail": "恩替卡韦、替诺福韦酯等一线核苷酸类似物",
+      "source": "CSCO 2024指南",
+      "evidence": "HBV相关HCC需全程抗病毒治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "抗病毒治疗",
+      "relation": "HCV相关HCC",
+      "tail": "DAAs（直接抗病毒药物）清除HCV",
+      "source": "CSCO 2024指南",
+      "evidence": "HCV相关HCC应进行DAA治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "索拉非尼序贯瑞戈非尼",
+      "relation": "疗效",
+      "tail": "中位OS可延长至26个月以上",
+      "source": "RESORCE研究事后分析",
+      "evidence": "索拉非尼-瑞戈非尼序贯治疗模式为标准二线治疗策略",
+      "domain": "csco_guideline",
+      "confidence": 0.85,
+      "pmid": "29171309"
+    },
+    {
+      "head": "肝功能评估",
+      "relation": "白蛋白-胆红素（ALBI）评分",
+      "tail": "评估肝功能储备，ALBI 1级预后最佳",
+      "source": "CSCO 2024指南",
+      "evidence": "ALBI评分可补充Child-Pugh分级",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "影像学评估",
+      "relation": "mRECIST标准",
+      "tail": "基于存活肿瘤强化的疗效评估标准",
+      "source": "CSCO 2024指南",
+      "evidence": "mRECIST用于评估HCC靶向/免疫治疗疗效",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "索拉非尼",
+      "relation": "常见不良反应",
+      "tail": "手足皮肤反应、腹泻、高血压、乏力",
+      "source": "CSCO 2024指南",
+      "evidence": "索拉非尼不良反应管理影响治疗持续性",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "常见不良反应",
+      "tail": "高血压、蛋白尿、手足皮肤反应、甲状腺功能减退",
+      "source": "CSCO 2024指南",
+      "evidence": "仑伐替尼需监测甲状腺功能和血压",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "甲状腺功能监测",
+      "tail": "治疗期间需定期监测TSH、FT3、FT4",
+      "source": "CSCO 2024指南",
+      "evidence": "甲状腺功能减退是仑伐替尼常见不良反应",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "TACE术后综合征",
+      "relation": "表现",
+      "tail": "发热、右上腹痛、肝功能异常",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE术后综合征通常在1周内缓解",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE治疗间隔",
+      "relation": "推荐间隔",
+      "tail": "根据肿瘤应答情况，一般间隔4-6周",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE不宜过于频繁，需评估肝功能和肿瘤应答",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC根治性治疗后随访",
+      "relation": "随访频率",
+      "tail": "前2年每3-6个月一次，之后每6-12个月一次",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC术后复发率较高，需规律随访",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC根治性治疗后随访",
+      "relation": "随访内容",
+      "tail": "AFP、肝脏超声/增强CT/增强MRI",
+      "source": "CSCO 2024指南",
+      "evidence": "多参数联合监测有助于早期发现复发",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "HCC高危人群筛查",
+      "relation": "筛查方法",
+      "tail": "腹部超声+AFP每6个月一次",
+      "source": "CSCO 2024指南/AASLD 2023",
+      "evidence": "筛查有助于早期发现HCC",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "37079346"
+    },
+    {
+      "head": "HCC高危人群筛查",
+      "relation": "定义",
+      "tail": "HBV/HCV感染、肝硬化、酒精性肝病、NASH",
+      "source": "CSCO 2024指南",
+      "evidence": "高危人群需定期筛查监测",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "MDT多学科讨论",
+      "relation": "意义",
+      "tail": "贯穿HCC诊疗全程，制定个体化治疗策略",
+      "source": "CSCO 2024指南",
+      "evidence": "MDT模式提高HCC综合诊疗水平",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "最佳支持治疗",
+      "relation": "适应证",
+      "tail": "BCLC D期、终末期肝病、体能状态差",
+      "source": "CSCO 2024指南",
+      "evidence": "最佳支持治疗改善生活质量",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝性脑病",
+      "relation": "处理原则",
+      "tail": "乳果糖、利福昔明、限制蛋白摄入",
+      "source": "CSCO 2024指南",
+      "evidence": "肝性脑病是晚期肝病严重并发症",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "腹水管理",
+      "relation": "治疗措施",
+      "tail": "利尿剂（螺内酯+呋塞米）、腹腔穿刺放液",
+      "source": "CSCO 2024指南",
+      "evidence": "腹水管理改善晚期HCC患者症状",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝肾综合征",
+      "relation": "定义",
+      "tail": "严重肝功能障碍导致的急性肾损伤",
+      "source": "CSCO 2024指南",
+      "evidence": "肝肾综合征预后差，需积极防治",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "自发性细菌性腹膜炎（SBP）",
+      "relation": "预防措施",
+      "tail": "诺氟沙星/利福昔明预防性治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "SBP是肝硬化患者严重并发症",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "上消化道出血",
+      "relation": "处理原则",
+      "tail": "生长抑素/PPI、胃镜止血、门体分流",
+      "source": "CSCO 2024指南",
+      "evidence": "食管胃底静脉曲张破裂出血需紧急处理",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    }
+  ]
+}

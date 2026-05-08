@@ -1,0 +1,581 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "NCCN/ESMO/EASL/AASLD肝癌指南知识图谱",
+  "domain": "nccn_esmo_guideline",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "NCCN Guidelines HCC 2024",
+      "relation": "版本更新",
+      "tail": "NCCN肝细胞癌临床实践指南2024.V1及后续更新版",
+      "source": "NCCN Guidelines Version 1.2024",
+      "evidence": "NCCN指南定期更新，反映最新循证医学证据",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "BCLC分期2022更新",
+      "relation": "治疗策略关联",
+      "tail": "0/A期（早期）：切除/消融/移植；B期（中期）：TACE；C期（晚期）：靶向/免疫；D期（终末期）：支持治疗",
+      "source": "BCLC 2022更新版",
+      "evidence": "BCLC分期系统是HCC治疗决策的基础",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "NCCN指南手术切除评估",
+      "relation": "肝功能要求",
+      "tail": "Child-Pugh A级，无门脉高压或门脉高压可控，残余肝体积≥30%（无肝硬化）或≥40%（肝硬化）",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "手术切除需综合评估肝功能和肝脏储备功能",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南消融治疗",
+      "relation": "适应证",
+      "tail": "单个肿瘤≤5cm，或2-3个肿瘤各≤3cm，不适合手术切除",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "消融治疗是早期HCC的根治性治疗选择",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南TACE适应证",
+      "relation": "BCLC B期",
+      "tail": "多结节性HCC，无血管侵犯或肝外转移，肝功能Child-Pugh A/B级",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "TACE是中期HCC的标准治疗",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南系统治疗",
+      "relation": "一线推荐",
+      "tail": "阿替利珠单抗+贝伐珠单抗（T+A）、度伐利尤单抗+替西木单抗（STRIDE）",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "免疫联合抗血管生成是晚期HCC一线标准治疗",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南系统治疗",
+      "relation": "一线备选",
+      "tail": "索拉非尼、仑伐替尼、多纳非尼（仅中国）",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "TKI类靶向药物仍是晚期HCC的重要治疗选择",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南二线治疗",
+      "relation": "推荐药物",
+      "tail": "卡博替尼、瑞戈非尼、雷莫西尤单抗（AFP≥400）、纳武利尤单抗",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "二线治疗选择需根据一线治疗情况个体化制定",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO Guidelines HCC 2024",
+      "relation": "系统治疗推荐",
+      "tail": "与NCCN/CSCO指南基本一致，强调免疫联合治疗",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "ESMO指南反映欧洲临床实践",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "AASLD Guidelines 2023",
+      "relation": "筛查推荐",
+      "tail": "高危人群（肝硬化、HBV感染等）每6个月行腹部超声筛查",
+      "source": "AASLD 2023 Guidelines",
+      "evidence": "AASLD推荐超声用于HCC筛查",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "37079346"
+    },
+    {
+      "head": "AASLD Guidelines 2023",
+      "relation": "诊断标准",
+      "tail": "高危人群：结节≥1cm + 超声特异性表现或CT/MRI典型强化模式可诊断HCC",
+      "source": "AASLD 2023 Guidelines",
+      "evidence": "HCC影像学诊断需满足典型强化特征",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "37079346"
+    },
+    {
+      "head": "EASL Guidelines HCC 2022",
+      "relation": "诊断标准",
+      "tail": "LI-RADS分类系统指导影像学诊断",
+      "source": "EASL Guidelines 2022",
+      "evidence": "EASL与AASLD指南在HCC诊断标准上基本一致",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-1",
+      "tail": "肯定良性病变",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 1类表示明确良性病变",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-2",
+      "tail": "可能良性，<8% HCC概率",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 2类提示低概率HCC",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-3",
+      "tail": "不确定，HCC概率中等（<50%）",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 3类需密切随访",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-4",
+      "tail": "可能HCC，HCC概率约50-95%",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 4类需要进一步评估或活检",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-5",
+      "tail": "肯定HCC，可直接诊断",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 5类具有100%特异性",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS分类",
+      "relation": "LR-M",
+      "tail": "可能恶性但非特指HCC，需活检",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LR-M可能为HCC或肝内胆管细胞癌",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "扩大标准",
+      "tail": "UCSF标准：单个肿瘤≤6.5cm，或2-3个肿瘤各≤4.5cm且总直径≤8cm",
+      "source": "UCSF Criteria",
+      "evidence": "部分中心采用扩大标准增加移植机会",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "14503944"
+    },
+    {
+      "head": "肝移植桥接治疗",
+      "relation": "目的",
+      "tail": "防止肿瘤进展超出移植标准，降低移植后复发",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "桥接治疗包括TACE、消融等局部治疗",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南立体定向放疗（SBRT）",
+      "relation": "适应证",
+      "tail": "早期HCC（1-3个肿瘤，≤6cm），不可切除但肝功能良好",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "SBRT是早期HCC非手术治疗选择",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南姑息性放疗",
+      "relation": "适应证",
+      "tail": "骨转移、脑转移、淋巴结转移等姑息减症治疗",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "放疗可有效缓解HCC转移灶相关症状",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO指南分子靶点",
+      "relation": "VEGF/VEGFR通路",
+      "tail": "索拉非尼、仑伐替尼、阿帕替尼、贝伐珠单抗等靶向药物作用靶点",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "抗血管生成是HCC靶向治疗核心机制",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "ESMO指南免疫治疗",
+      "relation": "PD-1/PD-L1抑制剂",
+      "tail": "阿替利珠单抗、度伐利尤单抗、纳武利尤单抗、信迪利单抗、卡瑞利珠单抗",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "免疫检查点抑制剂是HCC系统治疗重要组成",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "NCCN指南影像学评估",
+      "relation": "推荐检查",
+      "tail": "胸腹盆CT或MRI平扫+增强",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "HCC分期和疗效评估需完整影像学检查",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南PET-CT",
+      "relation": "应用价值",
+      "tail": "主要用于评估远处转移，对肝内病灶敏感性较低",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "PET-CT在HCC分期中价值有限",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "38039393"
+    },
+    {
+      "head": "EASL指南肝硬化评估",
+      "relation": "肝静脉压力梯度（HVPG）",
+      "tail": "HVPG≥10mmHg为临床显著门脉高压",
+      "source": "EASL Guidelines 2022",
+      "evidence": "门脉高压评估影响HCC治疗决策",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "35199336"
+    },
+    {
+      "head": "NCCN指南活检指征",
+      "relation": "适应证",
+      "tail": "影像学不典型病灶、无法手术需明确诊断、临床试验入组",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "HCC诊断通常基于影像学，但部分情况需活检",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "EASL-EORTC指南术后复发",
+      "relation": "早期复发定义",
+      "tail": "术后2年内复发",
+      "source": "EASL-EORTC Guidelines",
+      "evidence": "HCC术后早期复发与肿瘤本身特征相关",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "24434761"
+    },
+    {
+      "head": "EASL-EORTC指南术后复发",
+      "relation": "晚期复发定义",
+      "tail": "术后2年后复发，与肝硬化进展相关",
+      "source": "EASL-EORTC Guidelines",
+      "evidence": "晚期复发是新发肿瘤",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "24434761"
+    },
+    {
+      "head": "NCCN指南辅助治疗",
+      "relation": "TACE辅助治疗",
+      "tail": "术后辅助TACE可降低高危患者复发率",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "术后辅助TACE的价值尚存争议",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南辅助治疗",
+      "relation": "索拉非尼辅助",
+      "tail": "STORM研究：索拉非尼辅助治疗未显著延长DFS",
+      "source": "STORM研究/NCCN Guidelines 2024",
+      "evidence": "TKI辅助治疗在HCC中未证实获益",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "25459676"
+    },
+    {
+      "head": "ESMO指南靶向耐药",
+      "relation": "耐药后策略",
+      "tail": "更换不同作用机制靶向药物或进入免疫治疗",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "HCC耐药后治疗选择有限",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90
+    },
+    {
+      "head": "NCCN指南肝功能评估",
+      "relation": "Child-Pugh评分指标",
+      "tail": "白蛋白、腹水、胆红素、INR、 encephalopathy",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "Child-Pugh分级是HCC治疗决策的重要参考",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ALBI评分",
+      "relation": "计算公式",
+      "tail": "(0.085×胆红素μmol/L) + (0.66×白蛋白g/L) 取对数后计算",
+      "source": "ALBI score",
+      "evidence": "ALBI评分可更客观评估肝功能",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90
+    },
+    {
+      "head": "ICG R15试验",
+      "relation": "临床意义",
+      "tail": "ICG 15分钟滞留率反映肝脏储备功能",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "ICG R15<30%提示肝功能可耐受肝切除",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "NCCN指南转化治疗",
+      "relation": "目标",
+      "tail": "将不可切除HCC转化为可切除",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "靶向/免疫+局部治疗可实现转化切除",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南转化治疗",
+      "relation": "常用方案",
+      "tail": "TACE+靶向/免疫、HAIC+靶向/免疫",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "局部+系统治疗联合提高转化率",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "38039393"
+    },
+    {
+      "head": "AASLD指南AFP监测",
+      "relation": "筛查价值",
+      "tail": "AFP联合超声提高早期HCC检出率",
+      "source": "AASLD 2023 Guidelines",
+      "evidence": "约20-30% HCC患者AFP正常",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "37079346"
+    },
+    {
+      "head": "EASL指南PIVKA-II",
+      "relation": "临床应用",
+      "tail": "异常凝血酶原可作为HCC辅助诊断标志物",
+      "source": "EASL Guidelines 2022",
+      "evidence": "PIVKA-II与AFP互补提高诊断率",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "35199336"
+    },
+    {
+      "head": "NCCN指南GTV勾画",
+      "relation": "放疗计划",
+      "tail": "增强CT/MRI动脉期勾画肿瘤区域",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "精确放疗靶区勾画是治疗关键",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南TACE技术",
+      "relation": "栓塞终点",
+      "tail": "肿瘤血管完全充填后停滞+肿瘤染色消失",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "TACE栓塞终点判断影响疗效",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO指南肝外胆管癌",
+      "relation": "治疗策略",
+      "tail": "手术为主，晚期系统治疗（吉西他滨+顺铂）±靶向",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "肝外胆管细胞癌与HCC治疗策略不同",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90
+    },
+    {
+      "head": "EASL指南NASH相关HCC",
+      "relation": "特点",
+      "tail": "常在代谢综合征背景下发生，预后相对较好",
+      "source": "EASL-EASD-EASO 2024",
+      "evidence": "NASH相关HCC发病率逐年上升",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38573150"
+    },
+    {
+      "head": "NCCN指南酒精性肝病相关HCC",
+      "relation": "治疗考量",
+      "tail": "需评估戒酒时间，戒酒<6个月是移植禁忌",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "酒精性肝病相关HCC需关注戒酒情况",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO指南HBV相关HCC",
+      "relation": "抗病毒治疗",
+      "tail": "核苷酸类似物全程抗病毒，降低复发",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "HBV相关HCC抗病毒治疗改善预后",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "AASLD指南HCC筛查成本效益",
+      "relation": "结论",
+      "tail": "高危人群每6个月筛查具有成本效益",
+      "source": "AASLD 2023 Guidelines",
+      "evidence": "HCC筛查改善早期诊断率和生存",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "37079346"
+    },
+    {
+      "head": "NCCN指南症状管理",
+      "relation": "疼痛管理",
+      "tail": "按WHO三阶梯止痛原则，必要时使用阿片类药物",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "疼痛是HCC常见症状，需积极管理",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南营养支持",
+      "relation": "原则",
+      "tail": "高蛋白饮食（1.2-1.5g/kg/d），肝性脑病时限制蛋白",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "营养支持改善晚期HCC生活质量",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO指南免疫治疗监测",
+      "relation": "irAE管理",
+      "tail": "免疫性肝炎是HCC免疫治疗最常见irAE",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "irAE需多学科协作管理",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "NCCN指南混合型肝癌",
+      "relation": "定义",
+      "tail": "肝细胞癌和胆管细胞癌混合型，预后介于两者之间",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "混合型肝癌治疗原则参考HCC",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "BSG指南2024",
+      "relation": "成人HCC管理",
+      "tail": "英国胃肠病学会发布的HCC管理指南",
+      "source": "BSG Guidelines 2024",
+      "evidence": "BSG指南反映英国临床实践",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90
+    },
+    {
+      "head": "EASL指南肝切除术切缘",
+      "relation": "推荐切缘",
+      "tail": "≥1cm切缘可降低术后复发",
+      "source": "EASL Guidelines 2022",
+      "evidence": "切缘宽度与预后相关",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "35199336"
+    },
+    {
+      "head": "NCCN指南微创手术",
+      "relation": "腹腔镜/机器人",
+      "tail": "经验丰富的中心可开展微创肝切除",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "微创手术减少创伤但需技术保障",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "AASLD指南HCC分子分类",
+      "relation": "预后意义",
+      "tail": "增殖型预后差，非增殖型预后相对较好",
+      "source": "AASLD 2023 Guidelines",
+      "evidence": "HCC分子分型指导预后判断",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "37079346"
+    },
+    {
+      "head": "ESMO指南随访策略",
+      "relation": "根治性治疗后",
+      "tail": "前2年每3-4个月，后改为每6个月",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "规律随访早期发现复发",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.95
+    },
+    {
+      "head": "NCCN指南肝功能保护",
+      "relation": "营养支持",
+      "tail": "支链氨基酸可改善肝功能和生存",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "营养干预支持肝功能",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85,
+      "pmid": "38039393"
+    },
+    {
+      "head": "NCCN指南免疫治疗再挑战",
+      "relation": "策略",
+      "tail": "免疫治疗进展后可考虑更换免疫药物再挑战",
+      "source": "NCCN Guidelines 2024",
+      "evidence": "免疫再挑战需评估患者耐受性",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.80,
+      "pmid": "38039393"
+    },
+    {
+      "head": "ESMO指南联合治疗监测",
+      "relation": "疗效评估",
+      "tail": "免疫联合靶向治疗可能出现延迟应答",
+      "source": "ESMO Guidelines 2024",
+      "evidence": "免疫联合治疗需延长评估时间窗",
+      "domain": "nccn_esmo_guideline",
+      "confidence": 0.85
+    }
+  ]
+}

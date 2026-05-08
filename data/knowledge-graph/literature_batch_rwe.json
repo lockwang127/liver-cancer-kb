@@ -1,0 +1,380 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌真实世界数据与预后知识图谱",
+  "domain": "real_world_evidence_prognosis",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "HCC预后因素",
+      "relation": "主要因素",
+      "tail": "肿瘤分期、肝功能、门脉侵犯、体能状态、治疗方式",
+      "source": "多中心临床研究",
+      "evidence": "HCC预后受多因素影响",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC总体预后",
+      "relation": "5年生存率",
+      "tail": "约18%（整体），早期发现可提高至70%以上",
+      "source": "SEER数据库/GLOBOCAN",
+      "evidence": "HCC预后与诊断时分期密切相关",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "HCC早期预后",
+      "relation": "根治性治疗后5年生存率",
+      "tail": "肝切除术后5年生存率40-70%，消融术后5年生存率50-70%",
+      "source": "多中心临床数据",
+      "evidence": "早期HCC根治性治疗可获得长期生存",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC中期预后",
+      "relation": "TACE治疗后中位生存",
+      "tail": "TACE治疗后中位OS约20-30个月",
+      "source": "TACE真实世界数据",
+      "evidence": "TACE是中期HCC有效治疗手段",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC晚期预后",
+      "relation": "系统治疗后中位生存",
+      "tail": "T+A方案一线治疗后OS约19个月",
+      "source": "IMbrave150研究真实世界数据",
+      "evidence": "免疫联合治疗改善晚期HCC预后",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "HCC术后复发率",
+      "relation": "5年复发率",
+      "tail": "约50-70%",
+      "source": "多中心临床数据",
+      "evidence": "HCC术后复发率较高，需密切随访",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC复发模式",
+      "relation": "早期复发",
+      "tail": "术后2年内复发，与肿瘤侵袭性特征相关",
+      "source": "临床研究",
+      "evidence": "早期复发预后差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC复发模式",
+      "relation": "晚期复发",
+      "tail": "术后2年后复发，与肝硬化新发肿瘤相关",
+      "source": "临床研究",
+      "evidence": "晚期复发预后相对较好",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "肝移植预后",
+      "relation": "5年生存率",
+      "tail": "符合米兰标准患者5年生存率65-80%",
+      "source": "移植登记数据",
+      "evidence": "肝移植是HCC根治性治疗方式之一",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "肝移植复发率",
+      "relation": "5年复发率",
+      "tail": "符合米兰标准复发率约10-15%",
+      "source": "移植登记数据",
+      "evidence": "超出米兰标准复发率显著升高",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "门脉癌栓预后",
+      "relation": "影响",
+      "tail": "门脉癌栓是HCC不良预后因素，中位生存<1年",
+      "source": "多中心临床数据",
+      "evidence": "门脉癌栓显著影响治疗选择和预后",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "VP分型",
+      "relation": "VP1型",
+      "tail": "门脉二级分支以下癌栓，中位OS约15个月",
+      "source": "日本VP分型",
+      "evidence": "VP分型与预后相关",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "VP分型",
+      "relation": "VP2型",
+      "tail": "门脉一级分支癌栓，中位OS约10个月",
+      "source": "日本VP分型",
+      "evidence": "VP2型预后差于VP1型",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "VP分型",
+      "relation": "VP3型",
+      "tail": "门脉主干癌栓，中位OS约6个月",
+      "source": "日本VP分型",
+      "evidence": "VP3型预后极差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "VP分型",
+      "relation": "VP4型",
+      "tail": "门脉主干及肠系膜上静脉癌栓，中位OS<6个月",
+      "source": "日本VP分型",
+      "evidence": "VP4型预后最差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "肝外转移预后",
+      "relation": "影响",
+      "tail": "远处转移是HCC终末期表现，中位OS约6-8个月",
+      "source": "真实世界数据",
+      "evidence": "远处转移预后极差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "肺转移预后",
+      "relation": "HCC最常见远处转移",
+      "tail": "占肝外转移的40-50%",
+      "source": "临床数据",
+      "evidence": "肺是HCC最常见远处转移部位",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "骨转移预后",
+      "relation": "发生率",
+      "tail": "HCC骨转移发生率约20-40%",
+      "source": "临床数据",
+      "evidence": "骨转移严重影响生活质量",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "Child-Pugh分级与预后",
+      "relation": "A级预后",
+      "tail": "中位OS约26个月",
+      "source": "真实世界数据",
+      "evidence": "Child-Pugh A级预后最好",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "Child-Pugh分级与预后",
+      "relation": "B级预后",
+      "tail": "中位OS约10-13个月",
+      "source": "真实世界数据",
+      "evidence": "Child-Pugh B级预后中等",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "Child-Pugh分级与预后",
+      "relation": "C级预后",
+      "tail": "中位OS约3-4个月",
+      "source": "真实世界数据",
+      "evidence": "Child-Pugh C级预后极差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "体能状态（ECOG PS）与预后",
+      "relation": "PS 0-1分",
+      "tail": "预后较好，可耐受积极治疗",
+      "source": "多因素分析",
+      "evidence": "ECOG PS是HCC独立预后因素",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "体能状态（ECOG PS）与预后",
+      "relation": "PS ≥2分",
+      "tail": "预后差，治疗选择受限",
+      "source": "多因素分析",
+      "evidence": "PS≥2分患者治疗耐受性差",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "肿瘤数目与预后",
+      "relation": "单发vs多发",
+      "tail": "单发肿瘤预后优于多发肿瘤",
+      "source": "临床数据",
+      "evidence": "肿瘤数目是HCC预后因素",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "肿瘤大小与预后",
+      "relation": "大肿瘤",
+      "tail": "肿瘤>5cm预后较差",
+      "source": "临床数据",
+      "evidence": "肿瘤大小与预后相关",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "微血管侵犯（MVI）与预后",
+      "relation": "预后影响",
+      "tail": "MVI阳性是HCC术后复发高危因素",
+      "source": "病理研究",
+      "evidence": "MVI阳性患者5年生存率降低约20%",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "肿瘤分化程度与预后",
+      "relation": "低分化",
+      "tail": "低分化HCC预后差",
+      "source": "病理数据",
+      "evidence": "肿瘤分化程度是预后因素",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "真实世界TACE治疗模式",
+      "relation": "cTACE vs DEB-TACE",
+      "tail": "两种TACE技术在真实世界中广泛应用，疗效相当",
+      "source": "真实世界研究",
+      "evidence": "cTACE和DEB-TACE各有优劣",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "真实世界靶向治疗",
+      "relation": "治疗持续时间",
+      "tail": "真实世界中TKI中位治疗持续时间约3-5个月",
+      "source": "真实世界数据",
+      "evidence": "真实世界TKI治疗持续时间短于临床研究",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.85
+    },
+    {
+      "head": "真实世界免疫治疗",
+      "relation": "治疗模式",
+      "tail": "T+A方案是中国晚期HCC一线最常用方案之一",
+      "source": "中国真实世界数据",
+      "evidence": "免疫联合治疗成为真实世界标准",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "中国HCC特征",
+      "relation": "病因构成",
+      "tail": "HBV相关HCC占60-70%",
+      "source": "中国多中心数据",
+      "evidence": "中国HCC病因构成与西方不同",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "中国HCC分期",
+      "relation": "CNLC应用",
+      "tail": "CNLC分期更适合中国HCC患者特点",
+      "source": "中国临床实践",
+      "evidence": "CNLC分期指导中国HCC治疗决策",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC多学科团队（MDT）",
+      "relation": "预后影响",
+      "tail": "MDT讨论可改善HCC患者总体预后",
+      "source": "真实世界研究",
+      "evidence": "MDT模式提高HCC综合诊疗水平",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC转化治疗",
+      "relation": "真实世界转化率",
+      "tail": "约10-20%不可切除HCC可转化为可切除",
+      "source": "多中心数据",
+      "evidence": "靶向+免疫+局部治疗提高转化率",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.85
+    },
+    {
+      "head": "转化治疗后手术",
+      "relation": "预后",
+      "tail": "转化成功后手术切除可获得长期生存",
+      "source": "临床数据",
+      "evidence": "转化切除是晚期HCC治愈机会",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC肝移植时机",
+      "relation": "超出米兰标准后移植",
+      "tail": "复发率增高，需权衡利弊",
+      "source": "移植登记数据",
+      "evidence": "超出米兰标准肝移植需谨慎评估",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "索拉非尼治疗失败后",
+      "relation": "真实世界治疗选择",
+      "tail": "瑞戈非尼是最常用二线治疗",
+      "source": "真实世界数据",
+      "evidence": "索拉非尼-瑞戈非尼序贯模式真实世界应用广泛",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "HCC老年患者",
+      "relation": "治疗特点",
+      "tail": "≥70岁患者系统治疗耐受性可能下降，需个体化调整",
+      "source": "真实世界研究",
+      "evidence": "老年HCC患者治疗需关注安全性",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.85
+    },
+    {
+      "head": "HCC合并肝硬化",
+      "relation": "预后影响",
+      "tail": "肝硬化程度影响治疗耐受性和预后",
+      "source": "临床数据",
+      "evidence": "代偿性肝硬化治疗耐受性好于失代偿",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    },
+    {
+      "head": "HCC治疗可及性",
+      "relation": "中国现状",
+      "tail": "靶向药物和PD-1抑制剂已纳入医保，提高可及性",
+      "source": "医保数据",
+      "evidence": "中国HCC系统治疗可及性改善",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.90
+    },
+    {
+      "head": "射频消融vs手术切除",
+      "relation": "小肝癌疗效比较",
+      "tail": "肿瘤≤3cm时RFA与手术切除疗效相当",
+      "source": "多项RCT和meta分析",
+      "evidence": "小肝癌RFA可作为手术替代",
+      "domain": "real_world_evidence_prognosis",
+      "confidence": 0.95
+    }
+  ]
+}

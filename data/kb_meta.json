@@ -1,29 +1,30 @@
 {
-  "version": "1.0.0",
-  "build_at": "2026-05-08T11:09:16.893648",
-  "total_triplets": 70,
-  "total_domains": 4,
-  "domains": {
-    "csco_guideline": {
-      "name": "CSCO指南推荐",
-      "count": 18,
-      "source_file": "csco_2024.json"
-    },
-    "biomarkers_staging": {
-      "name": "分期系统与生物标志物",
-      "count": 18,
-      "source_file": "biomarkers.json"
-    },
-    "epidemiology": {
-      "name": "流行病学",
-      "count": 16,
-      "source_file": "epidemiology.json"
-    },
-    "treatment": {
-      "name": "治疗方案",
-      "count": 18,
-      "source_file": "treatment.json"
-    }
+  "version": "1.1.0",
+  "update_date": "2026-05-08",
+  "total_triplets": 368,
+  "duplicates_removed": 0,
+  "source_files": {
+    "biomarkers.json": 18,
+    "csco_2024.json": 18,
+    "epidemiology.json": 16,
+    "literature_batch_clinical_trials.json": 48,
+    "literature_batch_csco_2024.json": 61,
+    "literature_batch_molecular.json": 49,
+    "literature_batch_nccn_esmo.json": 59,
+    "literature_batch_new_targets.json": 40,
+    "literature_batch_rwe.json": 41,
+    "treatment.json": 18
   },
-  "schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json"
+  "domains": {
+    "biomarkers_staging": 18,
+    "csco_guideline": 78,
+    "epidemiology": 16,
+    "clinical_trials": 48,
+    "csco_guidline": 1,
+    "molecular_biology_biomarkers": 49,
+    "nccn_esmo_guideline": 59,
+    "new_targets_drug_development": 40,
+    "real_world_evidence_prognosis": 41,
+    "treatment": 18
+  }
 }
