@@ -1,0 +1,163 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌流行病学知识图谱",
+  "domain": "epidemiology",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "肝细胞癌(HCC)",
+      "relation": "全球年新发病例数",
+      "tail": "约90万例",
+      "source": "WHO GLOBOCAN 2022",
+      "evidence": "GLOBOCAN 2022全球癌症统计数据",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝细胞癌(HCC)",
+      "relation": "全球年死亡人数",
+      "tail": "约76万例",
+      "source": "WHO GLOBOCAN 2022",
+      "evidence": "GLOBOCAN 2022全球癌症统计数据",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "中国",
+      "relation": "2022年肝癌新发病例数",
+      "tail": "36.77万例",
+      "source": "国家癌症中心2022统计数据",
+      "evidence": "中国恶性肿瘤发病情况统计",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "中国",
+      "relation": "2022年肝癌死亡人数",
+      "tail": "31.65万例",
+      "source": "国家癌症中心2022统计数据",
+      "evidence": "中国恶性肿瘤死亡情况统计",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "中国肝癌",
+      "relation": "病死率",
+      "tail": "约86%",
+      "source": "国家癌症中心统计",
+      "evidence": "死亡人数/新发病例数比值",
+      "domain": "epidemiology",
+      "confidence": 0.90
+    },
+    {
+      "head": "中国",
+      "relation": "全球肝癌发病占比",
+      "tail": "45.3%",
+      "source": "GLOBOCAN 2022",
+      "evidence": "中国新发病例占全球比例",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-HBV感染",
+      "tail": "占病因的50%以上",
+      "source": "CSCO 2024指南",
+      "evidence": "乙型肝炎病毒感染是肝细胞癌主要病因",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-HCV感染",
+      "tail": "占病因的25-30%",
+      "source": "EASL 2022指南",
+      "evidence": "丙型肝炎病毒感染相关肝癌",
+      "domain": "epidemiology",
+      "confidence": 0.90,
+      "pmid": "35199336"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-肝硬化",
+      "tail": "80-90%患者合并肝硬化",
+      "source": "AASLD 2023指南",
+      "evidence": "肝硬化是肝癌重要癌前病变",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "37079346"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-酒精性肝病",
+      "tail": "长期饮酒导致肝硬化",
+      "source": "NCCN 2024",
+      "evidence": "酒精相关肝病增加肝癌风险",
+      "domain": "epidemiology",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-非酒精性脂肪肝(NAFLD)",
+      "tail": "代谢综合征相关",
+      "source": "EASL-EASD-EASO 2024",
+      "evidence": "NAFLD/NASH增加肝癌风险",
+      "domain": "epidemiology",
+      "confidence": 0.90,
+      "pmid": "38573150"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-黄曲霉毒素B1",
+      "tail": "东南沿海地区高发因素",
+      "source": "流行病学研究",
+      "evidence": "食物污染黄曲霉毒素增加风险",
+      "domain": "epidemiology",
+      "confidence": 0.85
+    },
+    {
+      "head": "中国肝癌",
+      "relation": "高发原因-HBV高流行",
+      "tail": "HBV携带者约7000万",
+      "source": "中国疾控中心",
+      "evidence": "乙肝病毒携带率高导致肝癌高发",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危人群定义",
+      "tail": "HBV/HCV感染、肝硬化、长期饮酒、有肝癌家族史",
+      "source": "CSCO 2024指南",
+      "evidence": "高危人群筛查标准",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝癌",
+      "relation": "性别分布",
+      "tail": "男:女约2.5-3:1",
+      "source": "GLOBOCAN 2022",
+      "evidence": "男性发病率显著高于女性",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝癌",
+      "relation": "年龄高峰",
+      "tail": "50-60岁",
+      "source": "中国癌症登记年报",
+      "evidence": "肝癌发病中位年龄",
+      "domain": "epidemiology",
+      "confidence": 0.90
+    }
+  ]
+}

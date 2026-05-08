@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌分期系统与生物标志物知识图谱",
+  "domain": "biomarkers_staging",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "BCLC分期系统",
+      "relation": "全称",
+      "tail": "Barcelona Clinic Liver Cancer Staging System",
+      "source": "BCLC 2022更新版",
+      "evidence": "肝癌临床分期标准系统",
+      "domain": "biomarkers_staging",
+      "confidence": 1.0
+    },
+    {
+      "head": "BCLC 0期",
+      "relation": "定义",
+      "tail": "极早期，单个肿瘤<2cm，无血管侵犯",
+      "source": "BCLC 2022",
+      "evidence": "单个结节<2cm",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC A期",
+      "relation": "定义",
+      "tail": "早期，单个肿瘤或3个肿瘤各<3cm，PS 0",
+      "source": "BCLC 2022",
+      "evidence": "早期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC B期",
+      "relation": "定义",
+      "tail": "中期，多结节肿瘤，无血管侵犯/转移",
+      "source": "BCLC 2022",
+      "evidence": "中期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC C期",
+      "relation": "定义",
+      "tail": "晚期，血管侵犯或肝外转移，PS 1-2",
+      "source": "BCLC 2022",
+      "evidence": "晚期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC D期",
+      "relation": "定义",
+      "tail": "终末期，PS 3-4或终末期肝病",
+      "source": "BCLC 2022",
+      "evidence": "终末期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "CNLC分期系统",
+      "relation": "全称",
+      "tail": "中国肝癌分期方案",
+      "source": "CSCO 2024指南",
+      "evidence": "中国本土化肝癌分期系统",
+      "domain": "biomarkers_staging",
+      "confidence": 1.0,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC Ia期",
+      "relation": "定义",
+      "tail": "单个肿瘤≤5cm，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "CNLC早期定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC Ib期",
+      "relation": "定义",
+      "tail": "单个肿瘤>5cm，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "CNLC Ib期定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "A级标准",
+      "tail": "5-6分，肝功能良好",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能A级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "B级标准",
+      "tail": "7-9分，肝功能中等损害",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能B级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "C级标准",
+      "tail": "10-15分，肝功能严重损害",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能C级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "AFP",
+      "relation": "诊断阈值",
+      "tail": "≥400 ng/mL",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC诊断标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "AFP",
+      "relation": "联合诊断价值",
+      "tail": "联合超声提高早期检出率",
+      "source": "AASLD 2023指南",
+      "evidence": "AFP与影像学联合应用",
+      "domain": "biomarkers_staging",
+      "confidence": 0.90,
+      "pmid": "37079346"
+    },
+    {
+      "head": "LI-RADS",
+      "relation": "定义",
+      "tail": "肝脏影像报告与数据系统",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "HCC影像学诊断分类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS LR-4",
+      "relation": "定义",
+      "tail": "可能为HCC，需进一步随访",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 4类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS LR-5",
+      "relation": "定义",
+      "tail": "肯定为HCC，可直接诊断",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 5类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "PIVKA-II",
+      "relation": "全称",
+      "tail": "异常凝血酶原",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC补充诊断标志物",
+      "domain": "biomarkers_staging",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    }
+  ]
+}

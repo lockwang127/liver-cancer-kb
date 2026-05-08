@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "build_at": "2026-05-08T11:08:07.515387",
+  "total_triplets": 70,
+  "total_domains": 4,
+  "domains": {
+    "csco_guideline": {
+      "name": "CSCO指南推荐",
+      "count": 18,
+      "source_file": "csco_2024.json"
+    },
+    "biomarkers_staging": {
+      "name": "分期系统与生物标志物",
+      "count": 18,
+      "source_file": "biomarkers.json"
+    },
+    "epidemiology": {
+      "name": "流行病学",
+      "count": 16,
+      "source_file": "epidemiology.json"
+    },
+    "treatment": {
+      "name": "治疗方案",
+      "count": 18,
+      "source_file": "treatment.json"
+    }
+  },
+  "schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json"
+}

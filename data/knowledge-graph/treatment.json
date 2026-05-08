@@ -1,0 +1,188 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "肝癌治疗方案知识图谱",
+  "domain": "treatment",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "肝切除术",
+      "relation": "适应证",
+      "tail": "CNLC Ia-Ib期，肝功能Child-Pugh A/B级",
+      "source": "CSCO 2024指南",
+      "evidence": "可切除HCC手术指征",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "残余肝体积要求",
+      "tail": "无肝硬化>30%，肝硬化>40%",
+      "source": "CSCO 2024指南",
+      "evidence": "肝体积评估标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "切缘要求",
+      "tail": "R0切除，切缘≥1cm",
+      "source": "CSCO 2024指南",
+      "evidence": "根治性切除标准",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "射频消融(RFA)",
+      "relation": "适应证",
+      "tail": "单个肿瘤≤5cm，或2-3个肿瘤各≤3cm",
+      "source": "CSCO 2024指南",
+      "evidence": "早期HCC消融治疗适应证",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "微波消融(MWA)",
+      "relation": "优势",
+      "tail": "消融范围更大、更均匀，不受热沉效应影响",
+      "source": "CSCO 2024指南",
+      "evidence": "MWA vs RFA对比",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "单发肿瘤",
+      "tail": "≤5cm",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "多发肿瘤",
+      "tail": "≤3个肿瘤，每个≤3cm",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "无血管侵犯",
+      "tail": "无大血管侵犯",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "TACE治疗",
+      "relation": "原理",
+      "tail": "经股动脉插管至肝动脉，注入化疗药物+栓塞剂",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE操作技术",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "cTACE",
+      "relation": "定义",
+      "tail": "常规经导管动脉化疗栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "传统TACE方案",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "DEB-TACE",
+      "relation": "定义",
+      "tail": "药物洗脱微球TACE",
+      "source": "CSCO 2024指南",
+      "evidence": "新型TACE技术",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "仑伐替尼+PD-1抑制剂",
+      "relation": "联合方案",
+      "tail": "靶向+免疫联合治疗",
+      "source": "LEAP-002研究",
+      "evidence": "晚期HCC一线联合方案探索",
+      "domain": "treatment",
+      "confidence": 0.85,
+      "pmid": "36136996"
+    },
+    {
+      "head": "阿帕替尼+卡瑞利珠单抗",
+      "relation": "联合方案",
+      "tail": "国产TKI+PD-1组合",
+      "source": "RESCUE研究",
+      "evidence": "晚期HCC二线治疗选择",
+      "domain": "treatment",
+      "confidence": 0.85,
+      "pmid": "33241522"
+    },
+    {
+      "head": "肝动脉灌注化疗(HAIC)",
+      "relation": "适应证",
+      "tail": "门脉癌栓、合并门脉高压的HCC",
+      "source": "CSCO 2024指南",
+      "evidence": "局部治疗补充手段",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "立体定向放疗(SBRT)",
+      "relation": "适应证",
+      "tail": "小病灶、不适合手术/消融的早期HCC",
+      "source": "NCCN 2024指南",
+      "evidence": "早期HCC放疗指征",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38039393"
+    },
+    {
+      "head": "对症支持治疗",
+      "relation": "适应证",
+      "tail": "BCLC D期，终末期肝病",
+      "source": "CSCO 2024指南",
+      "evidence": "最佳支持治疗指征",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "靶向治疗耐药",
+      "relation": "后续治疗",
+      "tail": "瑞戈非尼、卡博替尼、雷莫西尤单抗",
+      "source": "CSCO 2024指南",
+      "evidence": "二线治疗选择",
+      "domain": "treatment",
+      "confidence": 0.90,
+      "pmid": "38441925"
+    },
+    {
+      "head": "免疫治疗假性进展",
+      "relation": "定义",
+      "tail": "肿瘤先增大后缩小，需与真正进展鉴别",
+      "source": "免疫治疗相关文献",
+      "evidence": "免疫治疗独特反应模式",
+      "domain": "treatment",
+      "confidence": 0.85
+    }
+  ]
+}

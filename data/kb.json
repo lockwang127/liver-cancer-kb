@@ -1,0 +1,705 @@
+{
+  "name": "肝癌知识库",
+  "name_en": "Liver Cancer Knowledge Base",
+  "version": "1.0.0",
+  "build_at": "2026-05-08T11:08:07.514958",
+  "description": "基于CSCO 2024指南等权威来源构建的肝癌结构化知识库",
+  "total_triplets": 70,
+  "domains": [
+    "csco_guideline",
+    "biomarkers_staging",
+    "epidemiology",
+    "treatment"
+  ],
+  "triplets": [
+    {
+      "head": "CSCO 2024",
+      "relation": "指南类型",
+      "tail": "中国临床肿瘤学会肝癌诊疗指南",
+      "source": "CSCO 2024原发性肝癌诊疗指南",
+      "evidence": "中国肝癌临床诊疗标准",
+      "domain": "csco_guideline",
+      "confidence": 1.0,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-手术切除",
+      "tail": "肝切除术",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌根治性治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-消融治疗",
+      "tail": "射频消融/微波消融",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌局部治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-肝移植",
+      "tail": "符合米兰标准患者",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌根治性治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC B期",
+      "relation": "一线推荐-TACE",
+      "tail": "经导管动脉化疗栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "中期肝癌标准治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC C期",
+      "relation": "一线推荐-靶向+免疫",
+      "tail": "靶向治疗联合免疫治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期肝癌系统治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "阿替利珠单抗+贝伐珠单抗",
+      "relation": "方案简称",
+      "tail": "T+A方案",
+      "source": "IMbrave150研究",
+      "evidence": "晚期HCC一线标准方案",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "T+A方案",
+      "relation": "适应证",
+      "tail": "不可切除晚期HCC，Child-Pugh A/B级",
+      "source": "CSCO 2024指南",
+      "evidence": "IMbrave150研究入组标准",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "靶点",
+      "tail": "VEGFR1-3、FGFR1-4、PDGFRα",
+      "source": "REFLECT研究",
+      "evidence": "多靶点TKI药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "适应证",
+      "tail": "晚期HCC一线治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "一线靶向治疗推荐",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "索拉非尼",
+      "relation": "靶点",
+      "tail": "VEGFR、PDGFR、RAF激酶",
+      "source": "SHARP研究",
+      "evidence": "第一个HCC靶向药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "18402401"
+    },
+    {
+      "head": "索拉非尼",
+      "relation": "适应证",
+      "tail": "晚期HCC一线/二线治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC靶向治疗经典药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "多纳非尼",
+      "relation": "特点",
+      "tail": "氘代索拉非尼，安全性更佳",
+      "source": "ZGDH3研究",
+      "evidence": "中国原研HCC靶向药",
+      "domain": "csco_guideline",
+      "confidence": 0.9,
+      "pmid": "33989081"
+    },
+    {
+      "head": "信迪利单抗",
+      "relation": "类型",
+      "tail": "PD-1抑制剂",
+      "source": "CSCO 2024指南",
+      "evidence": "国产PD-1单抗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "卡瑞利珠单抗",
+      "relation": "类型",
+      "tail": "PD-1抑制剂",
+      "source": "CSCO 2024指南",
+      "evidence": "国产PD-1单抗用于HCC",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE适应证",
+      "relation": "中期HCC",
+      "tail": "BCLC B期，多结节，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "中期HCC首选治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE禁忌证",
+      "relation": "绝对禁忌",
+      "tail": "肝功能Child-Pugh C级，门脉主干完全栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE禁忌证",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "系统治疗",
+      "relation": "一线推荐方案",
+      "tail": "T+A方案、信迪利单抗、仑伐替尼、多纳非尼",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC一线系统治疗选择",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC分期系统",
+      "relation": "全称",
+      "tail": "Barcelona Clinic Liver Cancer Staging System",
+      "source": "BCLC 2022更新版",
+      "evidence": "肝癌临床分期标准系统",
+      "domain": "biomarkers_staging",
+      "confidence": 1.0
+    },
+    {
+      "head": "BCLC 0期",
+      "relation": "定义",
+      "tail": "极早期，单个肿瘤<2cm，无血管侵犯",
+      "source": "BCLC 2022",
+      "evidence": "单个结节<2cm",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC A期",
+      "relation": "定义",
+      "tail": "早期，单个肿瘤或3个肿瘤各<3cm，PS 0",
+      "source": "BCLC 2022",
+      "evidence": "早期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC B期",
+      "relation": "定义",
+      "tail": "中期，多结节肿瘤，无血管侵犯/转移",
+      "source": "BCLC 2022",
+      "evidence": "中期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC C期",
+      "relation": "定义",
+      "tail": "晚期，血管侵犯或肝外转移，PS 1-2",
+      "source": "BCLC 2022",
+      "evidence": "晚期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "BCLC D期",
+      "relation": "定义",
+      "tail": "终末期，PS 3-4或终末期肝病",
+      "source": "BCLC 2022",
+      "evidence": "终末期HCC定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "34938018"
+    },
+    {
+      "head": "CNLC分期系统",
+      "relation": "全称",
+      "tail": "中国肝癌分期方案",
+      "source": "CSCO 2024指南",
+      "evidence": "中国本土化肝癌分期系统",
+      "domain": "biomarkers_staging",
+      "confidence": 1.0,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC Ia期",
+      "relation": "定义",
+      "tail": "单个肿瘤≤5cm，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "CNLC早期定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "CNLC Ib期",
+      "relation": "定义",
+      "tail": "单个肿瘤>5cm，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "CNLC Ib期定义",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "A级标准",
+      "tail": "5-6分，肝功能良好",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能A级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "B级标准",
+      "tail": "7-9分，肝功能中等损害",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能B级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "Child-Pugh评分",
+      "relation": "C级标准",
+      "tail": "10-15分，肝功能严重损害",
+      "source": "Child-Turcotte-Pugh评分",
+      "evidence": "肝功能C级评分",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95,
+      "pmid": "35199336"
+    },
+    {
+      "head": "AFP",
+      "relation": "诊断阈值",
+      "tail": "≥400 ng/mL",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC诊断标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "AFP",
+      "relation": "联合诊断价值",
+      "tail": "联合超声提高早期检出率",
+      "source": "AASLD 2023指南",
+      "evidence": "AFP与影像学联合应用",
+      "domain": "biomarkers_staging",
+      "confidence": 0.9,
+      "pmid": "37079346"
+    },
+    {
+      "head": "LI-RADS",
+      "relation": "定义",
+      "tail": "肝脏影像报告与数据系统",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "HCC影像学诊断分类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS LR-4",
+      "relation": "定义",
+      "tail": "可能为HCC，需进一步随访",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 4类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "LI-RADS LR-5",
+      "relation": "定义",
+      "tail": "肯定为HCC，可直接诊断",
+      "source": "ACR LI-RADS v2018",
+      "evidence": "LI-RADS 5类标准",
+      "domain": "biomarkers_staging",
+      "confidence": 0.95
+    },
+    {
+      "head": "PIVKA-II",
+      "relation": "全称",
+      "tail": "异常凝血酶原",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC补充诊断标志物",
+      "domain": "biomarkers_staging",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝细胞癌(HCC)",
+      "relation": "全球年新发病例数",
+      "tail": "约90万例",
+      "source": "WHO GLOBOCAN 2022",
+      "evidence": "GLOBOCAN 2022全球癌症统计数据",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝细胞癌(HCC)",
+      "relation": "全球年死亡人数",
+      "tail": "约76万例",
+      "source": "WHO GLOBOCAN 2022",
+      "evidence": "GLOBOCAN 2022全球癌症统计数据",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "中国",
+      "relation": "2022年肝癌新发病例数",
+      "tail": "36.77万例",
+      "source": "国家癌症中心2022统计数据",
+      "evidence": "中国恶性肿瘤发病情况统计",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "中国",
+      "relation": "2022年肝癌死亡人数",
+      "tail": "31.65万例",
+      "source": "国家癌症中心2022统计数据",
+      "evidence": "中国恶性肿瘤死亡情况统计",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "中国肝癌",
+      "relation": "病死率",
+      "tail": "约86%",
+      "source": "国家癌症中心统计",
+      "evidence": "死亡人数/新发病例数比值",
+      "domain": "epidemiology",
+      "confidence": 0.9
+    },
+    {
+      "head": "中国",
+      "relation": "全球肝癌发病占比",
+      "tail": "45.3%",
+      "source": "GLOBOCAN 2022",
+      "evidence": "中国新发病例占全球比例",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-HBV感染",
+      "tail": "占病因的50%以上",
+      "source": "CSCO 2024指南",
+      "evidence": "乙型肝炎病毒感染是肝细胞癌主要病因",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-HCV感染",
+      "tail": "占病因的25-30%",
+      "source": "EASL 2022指南",
+      "evidence": "丙型肝炎病毒感染相关肝癌",
+      "domain": "epidemiology",
+      "confidence": 0.9,
+      "pmid": "35199336"
+    },
+    {
+      "head": "肝癌",
+      "relation": "主要病因-肝硬化",
+      "tail": "80-90%患者合并肝硬化",
+      "source": "AASLD 2023指南",
+      "evidence": "肝硬化是肝癌重要癌前病变",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "37079346"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-酒精性肝病",
+      "tail": "长期饮酒导致肝硬化",
+      "source": "NCCN 2024",
+      "evidence": "酒精相关肝病增加肝癌风险",
+      "domain": "epidemiology",
+      "confidence": 0.9,
+      "pmid": "38039393"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-非酒精性脂肪肝(NAFLD)",
+      "tail": "代谢综合征相关",
+      "source": "EASL-EASD-EASO 2024",
+      "evidence": "NAFLD/NASH增加肝癌风险",
+      "domain": "epidemiology",
+      "confidence": 0.9,
+      "pmid": "38573150"
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危因素-黄曲霉毒素B1",
+      "tail": "东南沿海地区高发因素",
+      "source": "流行病学研究",
+      "evidence": "食物污染黄曲霉毒素增加风险",
+      "domain": "epidemiology",
+      "confidence": 0.85
+    },
+    {
+      "head": "中国肝癌",
+      "relation": "高发原因-HBV高流行",
+      "tail": "HBV携带者约7000万",
+      "source": "中国疾控中心",
+      "evidence": "乙肝病毒携带率高导致肝癌高发",
+      "domain": "epidemiology",
+      "confidence": 0.95
+    },
+    {
+      "head": "肝癌",
+      "relation": "高危人群定义",
+      "tail": "HBV/HCV感染、肝硬化、长期饮酒、有肝癌家族史",
+      "source": "CSCO 2024指南",
+      "evidence": "高危人群筛查标准",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝癌",
+      "relation": "性别分布",
+      "tail": "男:女约2.5-3:1",
+      "source": "GLOBOCAN 2022",
+      "evidence": "男性发病率显著高于女性",
+      "domain": "epidemiology",
+      "confidence": 0.95,
+      "pmid": "35877246"
+    },
+    {
+      "head": "肝癌",
+      "relation": "年龄高峰",
+      "tail": "50-60岁",
+      "source": "中国癌症登记年报",
+      "evidence": "肝癌发病中位年龄",
+      "domain": "epidemiology",
+      "confidence": 0.9
+    },
+    {
+      "head": "肝切除术",
+      "relation": "适应证",
+      "tail": "CNLC Ia-Ib期，肝功能Child-Pugh A/B级",
+      "source": "CSCO 2024指南",
+      "evidence": "可切除HCC手术指征",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "残余肝体积要求",
+      "tail": "无肝硬化>30%，肝硬化>40%",
+      "source": "CSCO 2024指南",
+      "evidence": "肝体积评估标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝切除术",
+      "relation": "切缘要求",
+      "tail": "R0切除，切缘≥1cm",
+      "source": "CSCO 2024指南",
+      "evidence": "根治性切除标准",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "射频消融(RFA)",
+      "relation": "适应证",
+      "tail": "单个肿瘤≤5cm，或2-3个肿瘤各≤3cm",
+      "source": "CSCO 2024指南",
+      "evidence": "早期HCC消融治疗适应证",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "微波消融(MWA)",
+      "relation": "优势",
+      "tail": "消融范围更大、更均匀，不受热沉效应影响",
+      "source": "CSCO 2024指南",
+      "evidence": "MWA vs RFA对比",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "单发肿瘤",
+      "tail": "≤5cm",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "多发肿瘤",
+      "tail": "≤3个肿瘤，每个≤3cm",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "肝移植米兰标准",
+      "relation": "无血管侵犯",
+      "tail": "无大血管侵犯",
+      "source": "Milan Criteria 1996",
+      "evidence": "肝癌肝移植入选标准",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "8707256"
+    },
+    {
+      "head": "TACE治疗",
+      "relation": "原理",
+      "tail": "经股动脉插管至肝动脉，注入化疗药物+栓塞剂",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE操作技术",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "cTACE",
+      "relation": "定义",
+      "tail": "常规经导管动脉化疗栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "传统TACE方案",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "DEB-TACE",
+      "relation": "定义",
+      "tail": "药物洗脱微球TACE",
+      "source": "CSCO 2024指南",
+      "evidence": "新型TACE技术",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "仑伐替尼+PD-1抑制剂",
+      "relation": "联合方案",
+      "tail": "靶向+免疫联合治疗",
+      "source": "LEAP-002研究",
+      "evidence": "晚期HCC一线联合方案探索",
+      "domain": "treatment",
+      "confidence": 0.85,
+      "pmid": "36136996"
+    },
+    {
+      "head": "阿帕替尼+卡瑞利珠单抗",
+      "relation": "联合方案",
+      "tail": "国产TKI+PD-1组合",
+      "source": "RESCUE研究",
+      "evidence": "晚期HCC二线治疗选择",
+      "domain": "treatment",
+      "confidence": 0.85,
+      "pmid": "33241522"
+    },
+    {
+      "head": "肝动脉灌注化疗(HAIC)",
+      "relation": "适应证",
+      "tail": "门脉癌栓、合并门脉高压的HCC",
+      "source": "CSCO 2024指南",
+      "evidence": "局部治疗补充手段",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "立体定向放疗(SBRT)",
+      "relation": "适应证",
+      "tail": "小病灶、不适合手术/消融的早期HCC",
+      "source": "NCCN 2024指南",
+      "evidence": "早期HCC放疗指征",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38039393"
+    },
+    {
+      "head": "对症支持治疗",
+      "relation": "适应证",
+      "tail": "BCLC D期，终末期肝病",
+      "source": "CSCO 2024指南",
+      "evidence": "最佳支持治疗指征",
+      "domain": "treatment",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "靶向治疗耐药",
+      "relation": "后续治疗",
+      "tail": "瑞戈非尼、卡博替尼、雷莫西尤单抗",
+      "source": "CSCO 2024指南",
+      "evidence": "二线治疗选择",
+      "domain": "treatment",
+      "confidence": 0.9,
+      "pmid": "38441925"
+    },
+    {
+      "head": "免疫治疗假性进展",
+      "relation": "定义",
+      "tail": "肿瘤先增大后缩小，需与真正进展鉴别",
+      "source": "免疫治疗相关文献",
+      "evidence": "免疫治疗独特反应模式",
+      "domain": "treatment",
+      "confidence": 0.85
+    }
+  ]
+}

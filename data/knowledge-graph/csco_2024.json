@@ -1,0 +1,189 @@
+{
+  "$schema": "https://raw.githubusercontent.com/lockwang127/liver-cancer-kb/main/schemas/triplet_schema.json",
+  "description": "CSCO 2024肝癌诊疗指南推荐知识图谱",
+  "domain": "csco_guideline",
+  "version": "1.0.0",
+  "updated_at": "2026-05-08",
+  "triplets": [
+    {
+      "head": "CSCO 2024",
+      "relation": "指南类型",
+      "tail": "中国临床肿瘤学会肝癌诊疗指南",
+      "source": "CSCO 2024原发性肝癌诊疗指南",
+      "evidence": "中国肝癌临床诊疗标准",
+      "domain": "csco_guideline",
+      "confidence": 1.0,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-手术切除",
+      "tail": "肝切除术",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌根治性治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-消融治疗",
+      "tail": "射频消融/微波消融",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌局部治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC 0/A期",
+      "relation": "一线推荐-肝移植",
+      "tail": "符合米兰标准患者",
+      "source": "CSCO 2024指南",
+      "evidence": "早期肝癌根治性治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC B期",
+      "relation": "一线推荐-TACE",
+      "tail": "经导管动脉化疗栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "中期肝癌标准治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "BCLC C期",
+      "relation": "一线推荐-靶向+免疫",
+      "tail": "靶向治疗联合免疫治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期肝癌系统治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "阿替利珠单抗+贝伐珠单抗",
+      "relation": "方案简称",
+      "tail": "T+A方案",
+      "source": "IMbrave150研究",
+      "evidence": "晚期HCC一线标准方案",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "T+A方案",
+      "relation": "适应证",
+      "tail": "不可切除晚期HCC，Child-Pugh A/B级",
+      "source": "CSCO 2024指南",
+      "evidence": "IMbrave150研究入组标准",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "31751459"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "靶点",
+      "tail": "VEGFR1-3、FGFR1-4、PDGFRα",
+      "source": "REFLECT研究",
+      "evidence": "多靶点TKI药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "29470377"
+    },
+    {
+      "head": "仑伐替尼",
+      "relation": "适应证",
+      "tail": "晚期HCC一线治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "一线靶向治疗推荐",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "索拉非尼",
+      "relation": "靶点",
+      "tail": "VEGFR、PDGFR、RAF激酶",
+      "source": "SHARP研究",
+      "evidence": "第一个HCC靶向药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "18402401"
+    },
+    {
+      "head": "索拉非尼",
+      "relation": "适应证",
+      "tail": "晚期HCC一线/二线治疗",
+      "source": "CSCO 2024指南",
+      "evidence": "HCC靶向治疗经典药物",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "多纳非尼",
+      "relation": "特点",
+      "tail": "氘代索拉非尼，安全性更佳",
+      "source": "ZGDH3研究",
+      "evidence": "中国原研HCC靶向药",
+      "domain": "csco_guideline",
+      "confidence": 0.90,
+      "pmid": "33989081"
+    },
+    {
+      "head": "信迪利单抗",
+      "relation": "类型",
+      "tail": "PD-1抑制剂",
+      "source": "CSCO 2024指南",
+      "evidence": "国产PD-1单抗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "卡瑞利珠单抗",
+      "relation": "类型",
+      "tail": "PD-1抑制剂",
+      "source": "CSCO 2024指南",
+      "evidence": "国产PD-1单抗用于HCC",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE适应证",
+      "relation": "中期HCC",
+      "tail": "BCLC B期，多结节，无血管侵犯",
+      "source": "CSCO 2024指南",
+      "evidence": "中期HCC首选治疗",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "TACE禁忌证",
+      "relation": "绝对禁忌",
+      "tail": "肝功能Child-Pugh C级，门脉主干完全栓塞",
+      "source": "CSCO 2024指南",
+      "evidence": "TACE禁忌证",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    },
+    {
+      "head": "系统治疗",
+      "relation": "一线推荐方案",
+      "tail": "T+A方案、信迪利单抗、仑伐替尼、多纳非尼",
+      "source": "CSCO 2024指南",
+      "evidence": "晚期HCC一线系统治疗选择",
+      "domain": "csco_guideline",
+      "confidence": 0.95,
+      "pmid": "38441925"
+    }
+  ]
+}

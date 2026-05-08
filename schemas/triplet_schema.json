@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Knowledge Triplet Schema",
+  "description": "肝癌知识库三元组数据模型",
+  "type": "object",
+  "required": ["head", "relation", "tail", "source", "evidence", "domain", "confidence"],
+  "properties": {
+    "head": {
+      "type": "string",
+      "description": "实体头部/主语",
+      "minLength": 1
+    },
+    "relation": {
+      "type": "string",
+      "description": "关系/谓词",
+      "minLength": 1
+    },
+    "tail": {
+      "type": "string",
+      "description": "实体尾部/宾语",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "description": "数据来源（如指南名称、研究名称）",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "string",
+      "description": "证据描述",
+      "minLength": 1
+    },
+    "domain": {
+      "type": "string",
+      "description": "知识领域（如：epidemiology, biomarkers_staging, csco_guideline, treatment）",
+      "enum": ["epidemiology", "biomarkers_staging", "csco_guideline", "treatment", "diagnosis", "prognosis", "other"]
+    },
+    "confidence": {
+      "type": "number",
+      "description": "置信度（0-1）",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "pmid": {
+      "type": "string",
+      "description": "PubMed文献ID（可选）",
+      "pattern": "^[0-9]{6,9}$"
+    }
+  }
+}
